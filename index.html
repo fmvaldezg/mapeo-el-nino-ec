@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapeo colaborativo El Niño 2026–2027 · Ecuador</title>
+  <meta name="description" content="Parroquias de Ecuador afectadas por las lluvias de la temporada 2026–2027 donde la mayoría de las edificaciones aún no está en OpenStreetMap. Se actualiza cada semana.">
+  <meta property="og:title" content="Mapeo colaborativo El Niño 2026–2027 · Ecuador">
+  <meta property="og:description" content="Áreas candidatas para campañas de mapeo en OpenStreetMap, con fichas y archivos para el Tasking Manager.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230072B2'/%3E%3Cpath d='M8 22l6-12 4 8 3-5 4 9z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css"
+        integrity="sha384-MinO0mNliZ3vwppuPOUnGa+iq619pfMhLVUXfC4LHwSCvF9H+6P/KO4Q7qBOYV5V" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#panel">Saltar al panel</a>
+
+  <div class="app">
+    <aside id="panel" class="panel" tabindex="-1" aria-label="Panel de información">
+      <header class="cabecera">
+        <p class="sobretitulo">Temporada de lluvias y El Niño 2026–2027</p>
+        <h1>¿Dónde mapear en OpenStreetMap?</h1>
+        <p class="bajada">Parroquias con impacto alto por las lluvias donde la mayor parte de las edificaciones todavía no está en OpenStreetMap. Para organizar campañas de mapeo colaborativo en Ecuador.</p>
+        <p class="corte">Corte de datos: <strong id="corte">—</strong> · se actualiza cada lunes</p>
+      </header>
+
+      <section aria-labelledby="t-cifras">
+        <h2 id="t-cifras" class="visualmente-oculto">Cifras del corte</h2>
+        <dl class="cifras" id="cifras"></dl>
+      </section>
+
+      <section class="filtros" aria-labelledby="t-filtros">
+        <h2 id="t-filtros">Qué mostrar</h2>
+        <fieldset>
+          <legend>Lista</legend>
+          <label class="opcion"><input type="checkbox" name="grupo" value="ambas" checked>
+            <span class="muestra muestra-ambas" aria-hidden="true"></span> Reactiva y preparación</label>
+          <label class="opcion"><input type="checkbox" name="grupo" value="reactiva" checked>
+            <span class="muestra muestra-reactiva" aria-hidden="true"></span> Solo reactiva</label>
+          <label class="opcion"><input type="checkbox" name="grupo" value="preparacion" checked>
+            <span class="muestra muestra-preparacion" aria-hidden="true"></span> Solo preparación</label>
+        </fieldset>
+        <label class="opcion interruptor"><input type="checkbox" id="solo-prioritarias">
+          <span class="muestra muestra-prioritaria" aria-hidden="true"></span> Solo áreas prioritarias (eventos de los últimos 21 días)</label>
+      </section>
+
+      <section id="detalle" class="detalle" aria-live="polite" hidden></section>
+
+      <section aria-labelledby="t-lista">
+        <h2 id="t-lista">Áreas candidatas <span class="contador" id="contador"></span></h2>
+        <p class="ayuda">Ordenadas por prioridad (impacto × brecha). Elige una para verla en el mapa.</p>
+        <ol class="lista-areas" id="lista-areas"></ol>
+      </section>
+
+      <section aria-labelledby="t-novedades">
+        <h2 id="t-novedades">Novedades</h2>
+        <div id="novedades"></div>
+      </section>
+
+      <section aria-labelledby="t-gran">
+        <h2 id="t-gran">Gran escala</h2>
+        <p class="ayuda">Cumplen los mínimos, pero tienen más de 15 000 edificaciones por mapear: no caben en un mapatón. No tienen área ni ficha; cómo abordarlas lo decide la comunidad.</p>
+        <ul class="lista-simple" id="gran-escala"></ul>
+      </section>
+
+      <section id="metodo" aria-labelledby="t-metodo">
+        <details>
+          <summary><h2 id="t-metodo">¿Cómo se calcula?</h2></summary>
+          <div class="texto">
+            <p><strong>Prioridad = impacto × brecha de OSM ÷ 100.</strong> Las dos van de 0 a 100.</p>
+            <ul>
+              <li><strong>Impacto:</strong> eventos de la Secretaría Nacional de Gestión de Riesgos (SNGR) y de notas de prensa ubicados en la parroquia: número de eventos, semanas con eventos, personas y viviendas afectadas, infraestructura y vías. Cada componente toma el mayor valor entre la SNGR y la prensa (no se suman) y se convierte en percentil entre las parroquias con eventos.</li>
+              <li><strong>Brecha de OSM:</strong> 0,7 × la proporción de edificaciones (huellas de Overture Maps) que no están en OpenStreetMap + 0,3 × la proporción de edificaciones sin ninguna vía de OSM a menos de 100 m. Se mide alrededor de los eventos (1 km), no en toda la parroquia.</li>
+            </ul>
+            <p><strong>Dos listas:</strong></p>
+            <ul>
+              <li><strong>Reactiva:</strong> impacto en los últimos 21 días (impacto ≥ 60). Mapear ayuda a la respuesta en curso.</li>
+              <li><strong>Preparación:</strong> golpeadas en varias semanas de la temporada desde el 1 de septiembre (impacto ≥ 75 y al menos 4 semanas con eventos). Mapear antes del pico de lluvias de la Costa (febrero–marzo).</li>
+            </ul>
+            <p>En las dos, la brecha debe ser ≥ 50.</p>
+            <p><strong>Se excluyen:</strong></p>
+            <ul>
+              <li>zonas cubiertas en un 50 % o más por un proyecto reciente del Tasking Manager de HOT (actualizado desde 2023);</li>
+              <li>zonas con más de 15 000 edificaciones por mapear: van a <em>gran escala</em>;</li>
+              <li>zonas con menos de 30 edificaciones.</li>
+            </ul>
+            <p>El <strong>área prioritaria</strong> es, en las parroquias de ambas listas, la zona de los eventos de los últimos 21 días dentro del área propuesta; el Tasking Manager permite marcarla como prioritaria.</p>
+            <p>Detalles en el <a href="https://github.com/fmvaldezg/mapeo-el-nino-ec#readme">README del repositorio</a>.</p>
+          </div>
+        </details>
+      </section>
+
+      <section aria-labelledby="t-descargas">
+        <h2 id="t-descargas">Descargas</h2>
+        <ul class="descargas">
+          <li><a href="data/areas_mapeo.geojson" download>Áreas de mapeo (GeoJSON, WGS84)</a> — todas las áreas y áreas prioritarias.</li>
+          <li><a href="data/campanas.csv" download>Candidatas (CSV)</a> — una fila por parroquia, con las cifras medidas en el área.</li>
+          <li><a href="data/historial.csv" download>Historial de cortes (CSV)</a></li>
+        </ul>
+        <p class="ayuda">Para un proyecto del Tasking Manager, usa el <code>area.geojson</code> de cada área (botón en su detalle): <em>Crear proyecto → Subir archivo</em>.</p>
+      </section>
+
+      <footer class="pie">
+        <p class="aviso"><strong>Priorización orientativa; la decisión de activar una campaña es de la comunidad.</strong></p>
+        <p><strong>Fuentes:</strong> eventos de la Secretaría Nacional de Gestión de Riesgos (SNGR) y de prensa ecuatoriana (solo cifras agregadas); edificaciones de Overture Maps Foundation (ODbL); vías y servicios © colaboradores de OpenStreetMap (ODbL); límites parroquiales INEC / OCHA vía HDX (CC BY-IGO); proyectos del HOT Tasking Manager; ortofotos del Instituto Geográfico Militar (IGM).</p>
+        <p>Datos derivados de OpenStreetMap bajo <a href="https://opendatacommons.org/licenses/odbl/">ODbL</a>; código bajo licencia MIT. <a href="https://github.com/fmvaldezg/mapeo-el-nino-ec">Código y datos en GitHub</a>.</p>
+        <p>Un proyecto de <a href="https://felipevaldez.com/">Felipe Valdez</a>.</p>
+      </footer>
+    </aside>
+
+    <main class="mapa-contenedor">
+      <div id="mapa" class="mapa" role="region" aria-label="Mapa de las áreas de mapeo. Usa la lista del panel para elegir un área con el teclado."></div>
+      <div class="leyenda" aria-hidden="true">
+        <span><i class="muestra muestra-ambas"></i>Ambas listas</span>
+        <span><i class="muestra muestra-reactiva"></i>Reactiva</span>
+        <span><i class="muestra muestra-preparacion"></i>Preparación</span>
+        <span><i class="muestra muestra-prioritaria"></i>Área prioritaria</span>
+      </div>
+      <p class="error-mapa" id="error-mapa" hidden></p>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"
+          integrity="sha384-SYKAG6cglRMN0RVvhNeBY0r3FYKNOJtznwA0v7B5Vp9tr31xAHsZC0DqkQ/pZDmj" crossorigin="anonymous"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/mapa.js"></script>
+</body>
+</html>
