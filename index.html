@@ -35,10 +35,10 @@
           <legend>Lista</legend>
           <label class="opcion"><input type="checkbox" name="grupo" value="ambas" checked>
             <span class="muestra muestra-ambas" aria-hidden="true"></span> Ambas</label>
-          <label class="opcion"><input type="checkbox" name="grupo" value="reactiva" checked>
-            <span class="muestra muestra-reactiva" aria-hidden="true"></span> Solo recientes</label>
-          <label class="opcion"><input type="checkbox" name="grupo" value="preparacion" checked>
-            <span class="muestra muestra-preparacion" aria-hidden="true"></span> Solo recurrentes</label>
+          <label class="opcion"><input type="checkbox" name="grupo" value="recientes" checked>
+            <span class="muestra muestra-recientes" aria-hidden="true"></span> Solo recientes</label>
+          <label class="opcion"><input type="checkbox" name="grupo" value="recurrentes" checked>
+            <span class="muestra muestra-recurrentes" aria-hidden="true"></span> Solo recurrentes</label>
         </fieldset>
         <label class="opcion interruptor"><input type="checkbox" id="solo-prioritarias">
           <span class="muestra muestra-prioritaria" aria-hidden="true"></span> Solo áreas prioritarias (eventos de los últimos 21 días)</label>
@@ -113,8 +113,8 @@
       <div id="mapa" class="mapa" role="region" aria-label="Mapa de las áreas de mapeo. Usa la lista del panel para elegir un área con el teclado."></div>
       <div class="leyenda" aria-hidden="true">
         <span><i class="muestra muestra-ambas"></i>Ambas</span>
-        <span><i class="muestra muestra-reactiva"></i>Recientes</span>
-        <span><i class="muestra muestra-preparacion"></i>Recurrentes</span>
+        <span><i class="muestra muestra-recientes"></i>Recientes</span>
+        <span><i class="muestra muestra-recurrentes"></i>Recurrentes</span>
         <span><i class="muestra muestra-prioritaria"></i>Área prioritaria</span>
       </div>
       <p class="error-mapa" id="error-mapa" hidden></p>

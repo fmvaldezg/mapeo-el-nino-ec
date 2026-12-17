@@ -10,10 +10,10 @@
   --foco: #0b5cad;
   --ambas: #CC79A7;
   --ambas-borde: #9E4A7A;
-  --reactiva: #E69F00;
-  --reactiva-borde: #9A6500;
-  --preparacion: #0072B2;
-  --preparacion-borde: #00507E;
+  --recientes: #E69F00;
+  --recientes-borde: #9A6500;
+  --recurrentes: #0072B2;
+  --recurrentes-borde: #00507E;
   --prioritaria: #1A1A1A;
   --ancho-panel: 400px;
   --radio: 6px;
@@ -94,16 +94,16 @@ legend { font-size: 0.85rem; color: var(--texto-2); padding: 0; margin-bottom: 4
   border: 2px solid transparent;
 }
 .muestra-ambas { background: var(--ambas); border-color: var(--ambas-borde); }
-.muestra-reactiva { background: var(--reactiva); border-color: var(--reactiva-borde); }
-.muestra-preparacion { background: var(--preparacion); border-color: var(--preparacion-borde); }
+.muestra-recientes { background: var(--recientes); border-color: var(--recientes-borde); }
+.muestra-recurrentes { background: var(--recurrentes); border-color: var(--recurrentes-borde); }
 .muestra-prioritaria { background: transparent; border: 2px dashed var(--prioritaria); }
 
 .chip {
   display: inline-block; font-size: 0.78rem; padding: 1px 8px; border-radius: 999px;
   border: 1.5px solid; background: var(--fondo); color: var(--texto); white-space: nowrap; vertical-align: 1px;
 }
-.chip-reactiva { border-color: var(--reactiva-borde); }
-.chip-preparacion { border-color: var(--preparacion-borde); }
+.chip-recientes { border-color: var(--recientes-borde); }
+.chip-recurrentes { border-color: var(--recurrentes-borde); }
 .chip-nueva { border-color: var(--texto); font-weight: 600; }
 
 /* Lista de áreas: es también la vista de tabla y el acceso por teclado. */
@@ -179,7 +179,7 @@ details summary h2 { display: inline; margin: 0; }
 .leyenda .muestra { width: 13px; height: 13px; }
 .error-mapa {
   position: absolute; bottom: 40px; left: 10px; right: 10px; z-index: 2; margin: 0; background: #fff4e5;
-  border: 1px solid var(--reactiva-borde); padding: 8px 12px; border-radius: var(--radio); font-size: 0.9rem;
+  border: 1px solid var(--recientes-borde); padding: 8px 12px; border-radius: var(--radio); font-size: 0.9rem;
 }
 .maplibregl-popup-content { font: 0.88rem/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 10px 12px; }
 .maplibregl-popup-content p { margin: 6px 0 0; }

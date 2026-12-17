@@ -12,7 +12,7 @@ const estado = {
   porCodigo: new Map(), // codigo → propiedades de la parte «area»
   limites: new Map(), // codigo → [oeste, sur, este, norte]
   conPrioritaria: new Set(),
-  grupos: new Set(["ambas", "reactiva", "preparacion"]),
+  grupos: new Set(["ambas", "recientes", "recurrentes"]),
   soloPrioritarias: false,
   seleccion: null,
   popupHover: null,
@@ -77,7 +77,7 @@ function prepararDatos(areas) {
 // ---------------------------------------------------------------- mapa
 
 const colorPorGrupo = (clave) => ["match", ["get", "grupo"],
-  "ambas", COLORES.ambas[clave], "reactiva", COLORES.reactiva[clave], COLORES.preparacion[clave]];
+  "ambas", COLORES.ambas[clave], "recientes", COLORES.recientes[clave], COLORES.recurrentes[clave]];
 
 function filtroGrupos() {
   return ["in", ["get", "grupo"], ["literal", [...estado.grupos]]];
@@ -301,8 +301,8 @@ function renderCifras(r) {
   const cifras = [
     ["Áreas candidatas", miles(t.candidatas)],
     ["Edificaciones por mapear", miles(t.edificaciones_faltantes)],
-    ["Recientes", miles(t.reactiva)],
-    ["Recurrentes", miles(t.preparacion)],
+    ["Recientes", miles(t.recientes)],
+    ["Recurrentes", miles(t.recurrentes)],
     ["Con área prioritaria", miles(t.con_area_prioritaria)],
   ];
   $("#cifras").innerHTML = cifras.map(([n, v]) => `<div><dt>${n}</dt><dd>${v}</dd></div>`).join("");
@@ -384,6 +384,9 @@ async function iniciar() {
     console.error(err);
     return;
   }
+  for (const f of areas.features) renombrarCodigos(f.properties);
+  renombrarCodigos(resumen.totales);
+  for (const grupo of ["nuevas", "salen", "otra_lista", "gran_escala"]) (resumen[grupo] || []).forEach(renombrarCodigos);
   estado.areas = areas;
   estado.resumen = resumen;
   const centros = prepararDatos(areas);
