@@ -8,8 +8,8 @@ Mapa web de las parroquias de Ecuador con **impacto alto por las lluvias de la t
 
 ## Qué hay en el mapa
 
-- **Áreas candidatas**, coloreadas por lista: *reactiva*, *preparación* o *ambas*. Por debajo del zoom regional se muestran como puntos.
-- **Áreas prioritarias** (borde punteado): dónde ocurrieron los eventos de los últimos 21 días, en las parroquias que están en las dos listas. Un interruptor muestra solo esas.
+- **Áreas candidatas**, coloreadas por lista: *recientes*, *recurrentes* o *ambas*. Por debajo del zoom regional se muestran como puntos.
+- **Áreas prioritarias** (borde punteado): dónde ocurrieron los eventos de los últimos 21 días, en las parroquias que están en ambas listas. Un interruptor muestra solo esas.
 - **Detalle de cada área:** parroquia, cantón y provincia; listas; índices de impacto y de brecha; edificaciones por mapear; ortofoto más reciente del IGM y qué parte del área cubre; proyectos del Tasking Manager cercanos; enlace a la **ficha** completa y a los archivos GeoJSON.
 - **Ortofotos del IGM** sobre el mapa, para el área elegida, desde el geoportal del Instituto Geográfico Militar (WMS).
 - **Novedades** frente al corte anterior, la lista de **gran escala** y la explicación del cálculo.
@@ -21,12 +21,17 @@ Mapa web de las parroquias de Ecuador con **impacto alto por las lluvias de la t
 - **Impacto:** eventos registrados por la Secretaría Nacional de Gestión de Riesgos (SNGR) y por notas de prensa, ubicados en la parroquia. Componentes: número de eventos, semanas con eventos, personas afectadas o damnificadas, viviendas afectadas o destruidas, infraestructura (escuelas, salud, puentes) y km de vías. Cada componente toma el **mayor** valor entre la SNGR y la prensa (no se suman) y se convierte en percentil entre las parroquias con eventos en la ventana.
 - **Brecha de OSM:** 0,7 × % de edificaciones de Overture Maps que no vienen de OSM + 0,3 × % de edificaciones sin ninguna vía de OSM a menos de 100 m. Se mide en la zona de los eventos (círculos de 1 km alrededor de cada punto de la SNGR, recortados a la parroquia).
 
-**Dos listas:**
+**Dos listas**, porque hay dos razones para mapear:
 
-| Lista | Ventana | Impacto mínimo | Brecha mínima | Semanas con eventos |
-|---|---|---:|---:|---:|
-| Reactiva | últimos 21 días | 60 | 50 | 1 |
-| Preparación | toda la temporada (desde el 1-sep-2026) | 75 | 50 | 4 |
+| Lista | Para qué | Ventana | Impacto mínimo | Brecha mínima | Semanas con eventos |
+|---|---|---|---:|---:|---:|
+| Recientes | Apoyar la respuesta en curso | últimos 21 días | 60 | 50 | 1 |
+| Recurrentes | Prepararse antes del pico de lluvias de la Costa (febrero–marzo) | toda la temporada (desde el 1-sep-2026) | 75 | 50 | 4 |
+
+- Una lista solo de la temporada no ve las parroquias golpeadas por primera vez hace unos días; una lista solo de los últimos 21 días pierde las que se inundan una y otra vez pero tuvieron unas semanas tranquilas.
+- **Ambas:** parroquias que están en las dos listas, la señal más fuerte. Solo ellas tienen área prioritaria.
+- El impacto es un percentil calculado aparte en cada ventana, así que los índices de una lista no se comparan con los de la otra.
+- En los datos, las listas conservan sus códigos internos: `reactiva` = recientes y `preparacion` = recurrentes.
 
 **No son candidatas:**
 
@@ -55,10 +60,10 @@ Para crear un proyecto en el Tasking Manager: *Crear proyecto → Subir archivo*
 | Columna | Descripción |
 |---|---|
 | `orden` | Puesto por prioridad |
-| `listas` | `reactiva`, `preparacion` o ambas (separadas por `;`) |
+| `listas` | `reactiva` (recientes), `preparacion` (recurrentes) o ambas (separadas por `;`) |
 | `prioridad` | Impacto × brecha ÷ 100, en la lista donde es mayor |
-| `indice_impacto_reactiva`, `indice_brecha_reactiva` | Índices (0–100) en la lista reactiva; vacíos si no es candidata en ella |
-| `indice_impacto_preparacion`, `indice_brecha_preparacion` | Lo mismo en la lista de preparación |
+| `indice_impacto_reactiva`, `indice_brecha_reactiva` | Índices (0–100) en la lista de recientes; vacíos si no es candidata en ella |
+| `indice_impacto_preparacion`, `indice_brecha_preparacion` | Lo mismo en la lista de recurrentes |
 | `provincia`, `canton`, `parroquia`, `codigo_dpa_parroquia` | Ubicación según la DPA del INEC |
 | `area_km2` | Superficie del área de mapeo |
 | `edificaciones_total` | Edificaciones de Overture Maps en el área |

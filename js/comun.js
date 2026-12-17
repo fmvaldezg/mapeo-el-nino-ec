@@ -11,8 +11,9 @@ const COLORES = {
   seleccion: "#1A1A1A",
 };
 
-const NOMBRES_LISTA = { reactiva: "Reactiva", preparacion: "Preparación" };
-const NOMBRES_GRUPO = { ambas: "Reactiva y preparación", reactiva: "Reactiva", preparacion: "Preparación" };
+// Los códigos (reactiva, preparacion) vienen de los datos; solo cambia el nombre visible.
+const NOMBRES_LISTA = { reactiva: "Recientes", preparacion: "Recurrentes" };
+const NOMBRES_GRUPO = { ambas: "Ambas", reactiva: "Recientes", preparacion: "Recurrentes" };
 
 // Formato de las fichas: espacio fino como separador de miles y coma decimal.
 function miles(n) {

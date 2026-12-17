@@ -20,7 +20,7 @@
       <header class="cabecera">
         <p class="sobretitulo">Temporada de lluvias y El Niño 2026–2027</p>
         <h1>¿Dónde mapear en OpenStreetMap?</h1>
-        <p class="bajada">Parroquias con impacto alto por las lluvias donde la mayor parte de las edificaciones todavía no está en OpenStreetMap. Para organizar campañas de mapeo colaborativo en Ecuador.</p>
+        <p class="bajada">Mapa de áreas para organizar campañas de mapeo en OSM. Identifica las parroquias afectadas por las lluvias que tienen pocas edificaciones mapeadas en OSM.</p>
         <p class="corte">Corte de datos: <strong id="corte">—</strong> · se actualiza cada lunes</p>
       </header>
 
@@ -34,11 +34,11 @@
         <fieldset>
           <legend>Lista</legend>
           <label class="opcion"><input type="checkbox" name="grupo" value="ambas" checked>
-            <span class="muestra muestra-ambas" aria-hidden="true"></span> Reactiva y preparación</label>
+            <span class="muestra muestra-ambas" aria-hidden="true"></span> Ambas</label>
           <label class="opcion"><input type="checkbox" name="grupo" value="reactiva" checked>
-            <span class="muestra muestra-reactiva" aria-hidden="true"></span> Solo reactiva</label>
+            <span class="muestra muestra-reactiva" aria-hidden="true"></span> Solo recientes</label>
           <label class="opcion"><input type="checkbox" name="grupo" value="preparacion" checked>
-            <span class="muestra muestra-preparacion" aria-hidden="true"></span> Solo preparación</label>
+            <span class="muestra muestra-preparacion" aria-hidden="true"></span> Solo recurrentes</label>
         </fieldset>
         <label class="opcion interruptor"><input type="checkbox" id="solo-prioritarias">
           <span class="muestra muestra-prioritaria" aria-hidden="true"></span> Solo áreas prioritarias (eventos de los últimos 21 días)</label>
@@ -72,19 +72,20 @@
               <li><strong>Impacto:</strong> eventos de la Secretaría Nacional de Gestión de Riesgos (SNGR) y de notas de prensa ubicados en la parroquia: número de eventos, semanas con eventos, personas y viviendas afectadas, infraestructura y vías. Cada componente toma el mayor valor entre la SNGR y la prensa (no se suman) y se convierte en percentil entre las parroquias con eventos.</li>
               <li><strong>Brecha de OSM:</strong> 0,7 × la proporción de edificaciones (huellas de Overture Maps) que no están en OpenStreetMap + 0,3 × la proporción de edificaciones sin ninguna vía de OSM a menos de 100 m. Se mide alrededor de los eventos (1 km), no en toda la parroquia.</li>
             </ul>
-            <p><strong>Dos listas:</strong></p>
+            <p><strong>Dos listas</strong>, porque hay dos razones para mapear:</p>
             <ul>
-              <li><strong>Reactiva:</strong> impacto en los últimos 21 días (impacto ≥ 60). Mapear ayuda a la respuesta en curso.</li>
-              <li><strong>Preparación:</strong> golpeadas en varias semanas de la temporada desde el 1 de septiembre (impacto ≥ 75 y al menos 4 semanas con eventos). Mapear antes del pico de lluvias de la Costa (febrero–marzo).</li>
+              <li><strong>Recientes:</strong> eventos en los últimos 21 días (impacto ≥ 60). Mapear ahora ayuda a la respuesta.</li>
+              <li><strong>Recurrentes:</strong> afectadas en 4 semanas o más desde el 1 de septiembre (impacto ≥ 75). Mapear antes del pico de lluvias de la Costa (febrero–marzo).</li>
+              <li><strong>Ambas:</strong> recientes y recurrentes a la vez; es la señal más fuerte.</li>
             </ul>
-            <p>En las dos, la brecha debe ser ≥ 50.</p>
+            <p>En las dos, la brecha debe ser ≥ 50. El impacto se calcula aparte en cada lista, así que sus índices no se comparan entre sí.</p>
             <p><strong>Se excluyen:</strong></p>
             <ul>
               <li>zonas cubiertas en un 50 % o más por un proyecto reciente del Tasking Manager de HOT (actualizado desde 2023);</li>
               <li>zonas con más de 15 000 edificaciones por mapear: van a <em>gran escala</em>;</li>
               <li>zonas con menos de 30 edificaciones.</li>
             </ul>
-            <p>El <strong>área prioritaria</strong> es, en las parroquias de ambas listas, la zona de los eventos de los últimos 21 días dentro del área propuesta; el Tasking Manager permite marcarla como prioritaria.</p>
+            <p>El <strong>área prioritaria</strong> es, en las parroquias que están en ambas listas, la zona de los eventos de los últimos 21 días dentro del área propuesta; el Tasking Manager permite marcarla como prioritaria.</p>
             <p>Detalles en el <a href="https://github.com/fmvaldezg/mapeo-el-nino-ec#readme">README del repositorio</a>.</p>
           </div>
         </details>
@@ -111,9 +112,9 @@
     <main class="mapa-contenedor">
       <div id="mapa" class="mapa" role="region" aria-label="Mapa de las áreas de mapeo. Usa la lista del panel para elegir un área con el teclado."></div>
       <div class="leyenda" aria-hidden="true">
-        <span><i class="muestra muestra-ambas"></i>Ambas listas</span>
-        <span><i class="muestra muestra-reactiva"></i>Reactiva</span>
-        <span><i class="muestra muestra-preparacion"></i>Preparación</span>
+        <span><i class="muestra muestra-ambas"></i>Ambas</span>
+        <span><i class="muestra muestra-reactiva"></i>Recientes</span>
+        <span><i class="muestra muestra-preparacion"></i>Recurrentes</span>
         <span><i class="muestra muestra-prioritaria"></i>Área prioritaria</span>
       </div>
       <p class="error-mapa" id="error-mapa" hidden></p>

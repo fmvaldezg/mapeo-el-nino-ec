@@ -301,8 +301,8 @@ function renderCifras(r) {
   const cifras = [
     ["Áreas candidatas", miles(t.candidatas)],
     ["Edificaciones por mapear", miles(t.edificaciones_faltantes)],
-    ["Lista reactiva", miles(t.reactiva)],
-    ["Lista de preparación", miles(t.preparacion)],
+    ["Recientes", miles(t.reactiva)],
+    ["Recurrentes", miles(t.preparacion)],
     ["Con área prioritaria", miles(t.con_area_prioritaria)],
   ];
   $("#cifras").innerHTML = cifras.map(([n, v]) => `<div><dt>${n}</dt><dd>${v}</dd></div>`).join("");
@@ -326,7 +326,7 @@ function renderNovedades(r) {
     : "<p>Ninguna.</p>");
   if (r.otra_lista.length) {
     partes.push(`<h3>Entran a otra lista (${r.otra_lista.length})</h3>`);
-    partes.push(`<ul class="lista-simple">${r.otra_lista.map((f) => `<li>${botonArea(f, f.parroquia)} (${lugar(f)}) — ahora también ${f.listas_nuevas.map((l) => NOMBRES_LISTA[l].toLowerCase()).join(" y ")}</li>`).join("")}</ul>`);
+    partes.push(`<ul class="lista-simple">${r.otra_lista.map((f) => `<li>${botonArea(f, f.parroquia)} (${lugar(f)}) — ahora también en ${f.listas_nuevas.map((l) => NOMBRES_LISTA[l].toLowerCase()).join(" y ")}</li>`).join("")}</ul>`);
   }
   partes.push(`<h3>Dejan de ser candidatas (${r.salen.length})</h3>`);
   partes.push(r.salen.length
