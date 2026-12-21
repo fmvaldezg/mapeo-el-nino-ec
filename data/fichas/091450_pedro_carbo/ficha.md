@@ -1,35 +1,35 @@
 # Pedro Carbo (Pedro Carbo, Guayas)
 
-**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-14 · lista reactiva: puesto 11 de 20 · lista de preparación: puesto 21 de 28 · código DPA 091450
+**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-21 · recientes: puesto 14 de 23 · recurrentes: puesto 24 de 32 · código DPA 091450
 
 ![Mapa del área propuesta](mapa.svg)
 
 ## Por qué
 
-- **Temporada (desde 2026-09-01):** 26 eventos en 13 semanas distintas (SNGR: 26, prensa: 0); el último, el 2026-12-07.
+- **Temporada (desde 2026-09-01):** 27 eventos en 14 semanas distintas (SNGR: 27, prensa: 0); el último, el 2026-12-16.
 - **Últimos 21 días:** 5 eventos.
-- **Tipos:** Inundación (17), Lluvias intensas (3), Exceso de humedad (3), Vendaval (2), Hundimiento (1).
+- **Tipos:** Inundación (18), Lluvias intensas (3), Exceso de humedad (3), Vendaval (2), Hundimiento (1).
 - **Afectación reportada en la temporada:** 3 605 personas afectadas o damnificadas, 900 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
-- **El Niño:** 25 de 26 eventos de la SNGR cumplen su criterio de El Niño.
+- **El Niño:** 26 de 27 eventos de la SNGR cumplen su criterio de El Niño.
 
 ## Qué falta en OSM
 
-Medido dentro del área propuesta y de la prioritaria, con edificaciones de Overture (2026-11-18.0) y OSM del 2026-12-14.
+Medido dentro del área propuesta y de la prioritaria, con edificaciones de Overture (2026-12-16.0) y OSM del 2026-12-20.
 
 | | Área propuesta | Área prioritaria (eventos recientes) |
 |---|---:|---:|
-| Superficie | 51,8 km² | 15,6 km² |
-| Edificaciones (Overture) | 7 074 | 2 292 |
-| Ya en OSM | 99 (1 %) | 41 (2 %) |
-| **Por mapear** | **6 975** | **2 251** |
-| Sin vía de OSM a menos de 100 m | 504 (7 %) | 142 (6 %) |
-| Vías y caminos en OSM | 105,9 km + 8,4 km | 35,3 km + 3,7 km |
-| Ríos, esteros y canales en OSM | 40,1 km | 13,9 km |
-| Escuelas · salud · puentes en OSM | 12 · 2 · 8 | 3 · 0 · 1 |
+| Superficie | 52,1 km² | 14,3 km² |
+| Edificaciones (Overture) | 7 254 | 5 357 |
+| Ya en OSM | 99 (1 %) | 6 (0 %) |
+| **Por mapear** | **7 155** | **5 351** |
+| Sin vía de OSM a menos de 100 m | 523 (7 %) | 136 (2 %) |
+| Vías y caminos en OSM | 107,6 km + 8,5 km | 65,5 km + 1,6 km |
+| Ríos, esteros y canales en OSM | 40,1 km | 10,3 km |
+| Escuelas · salud · puentes en OSM | 12 · 2 · 8 | 5 · 1 · 2 |
 
 ## Propuesta
 
-- **Edificaciones:** unas 6 975 por mapear (`building=*`). Las huellas de Microsoft y Google sirven de guía o, con RapiD, según las normas de la comunidad; no se importan en bloque sin seguir la guía de importaciones de OSM.
+- **Edificaciones:** unas 7 155 por mapear (`building=*`). Las huellas de Microsoft y Google sirven de guía o, con RapiD, según las normas de la comunidad; no se importan en bloque sin seguir la guía de importaciones de OSM.
 - **Movimientos en masa:** hubo deslizamientos, hundimientos o derrumbes: conviene que las vías de acceso queden completas y conectadas.
 - **Archivos para el Tasking Manager:** [`area.geojson`](area.geojson) y [`area_prioritaria.geojson`](area_prioritaria.geojson) (para marcarla como prioritaria), en WGS84.
 - Se quitaron del área 1,5 km² ya cubiertos por proyectos recientes del Tasking Manager.
@@ -42,7 +42,7 @@ Medido dentro del área propuesta y de la prioritaria, con edificaciones de Over
 
 ## Ortofotos del IGM
 
-Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-14): juntas, cubren el 100 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
+Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-21): juntas, cubren el 100 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
 
 | Toma | Capa | Resolución | Cubre del área | Servicio WMS |
 |---|---|---:|---:|---|
@@ -76,12 +76,12 @@ Son imágenes anteriores a los eventos de la temporada: sirven para edificacione
 
 | Fecha | Tipo | Lugar | Fuente |
 |---|---|---|---|
-| 2026-12-07 | Inundación | Recinto Las Mercedes | SNGR (NINO_2939) |
-| 2026-12-04 | Inundación | Recinto Caña Brava | SNGR (NINO_2762) |
-| 2026-12-04 | Inundación | Recinto Villao | SNGR (NINO_2761) |
-| 2026-12-02 | Inundación | Mis Ensueños | SNGR (NINO_2653) |
-| 2026-11-25 | Inundación | Recinto San José | SNGR (NINO_2365) |
-| 2026-11-18 | Inundación | Sector Miraflores | SNGR (NINO_1981) |
+| 2026-12-16 | Inundación | Varios Sectores (Recinto 2 bocas, San Jacinto y Baquedano) | SNGR (NINO_3218) |
+| 2026-12-07 | Inundación | Recinto Las Mercedes | SNGR (NINO_3001) |
+| 2026-12-04 | Inundación | Recinto Caña Brava | SNGR (NINO_2819) |
+| 2026-12-04 | Inundación | Recinto Villao | SNGR (NINO_2818) |
+| 2026-12-02 | Inundación | Mis Ensueños | SNGR (NINO_2707) |
+| 2026-11-25 | Inundación | Recinto San José | SNGR (NINO_2402) |
 
 ---
 

@@ -1,83 +1,25 @@
 {
- "corte": "2026-12-14",
- "corte_anterior": "2026-12-12",
+ "corte": "2026-12-21",
+ "corte_anterior": "2026-12-15",
  "totales": {
-  "candidatas": 34,
-  "reactiva": 20,
-  "preparacion": 28,
+  "candidatas": 41,
+  "recientes": 23,
+  "recurrentes": 32,
   "ambas": 14,
   "con_area_prioritaria": 14,
-  "edificaciones_faltantes": 133710
+  "edificaciones_faltantes": 184693
  },
  "nuevas": [
   {
-   "codigo": "090550",
-   "parroquia": "Colimes",
-   "canton": "Colimes",
-   "provincia": "Guayas",
+   "codigo": "011550",
+   "parroquia": "Camilo Ponce Enríquez",
+   "canton": "Camilo Ponce Enríquez",
+   "provincia": "Azuay",
    "listas": [
-    "reactiva",
-    "preparacion"
+    "recientes"
    ],
-   "edificaciones_faltantes": 3441,
-   "carpeta": "090550_colimes"
-  },
-  {
-   "codigo": "091950",
-   "parroquia": "El Salitre",
-   "canton": "Salitre",
-   "provincia": "Guayas",
-   "listas": [
-    "preparacion"
-   ],
-   "edificaciones_faltantes": 5889,
-   "carpeta": "091950_el_salitre"
-  },
-  {
-   "codigo": "100250",
-   "parroquia": "Atuntaqui",
-   "canton": "Antonio Ante",
-   "provincia": "Imbabura",
-   "listas": [
-    "reactiva"
-   ],
-   "edificaciones_faltantes": 5594,
-   "carpeta": "100250_atuntaqui"
-  },
-  {
-   "codigo": "131950",
-   "parroquia": "Puerto López",
-   "canton": "Puerto López",
-   "provincia": "Manabí",
-   "listas": [
-    "reactiva"
-   ],
-   "edificaciones_faltantes": 3323,
-   "carpeta": "131950_puerto_lopez"
-  },
-  {
-   "codigo": "240153",
-   "parroquia": "Chanduy",
-   "canton": "Santa Elena",
-   "provincia": "Santa Elena",
-   "listas": [
-    "preparacion"
-   ],
-   "edificaciones_faltantes": 3032,
-   "carpeta": "240153_chanduy"
-  }
- ],
- "salen": [
-  {
-   "codigo": "020251",
-   "parroquia": "San José del Tambo",
-   "canton": "Chillanes",
-   "provincia": "Bolívar",
-   "listas": [
-    "reactiva"
-   ],
-   "edificaciones_faltantes": 691,
-   "carpeta": "020251_san_jose_del_tambo"
+   "edificaciones_faltantes": 1214,
+   "carpeta": "011550_camilo_ponce_enriquez"
   },
   {
    "codigo": "020551",
@@ -85,43 +27,55 @@
    "canton": "San Miguel",
    "provincia": "Bolívar",
    "listas": [
-    "reactiva"
+    "recientes",
+    "recurrentes"
    ],
-   "edificaciones_faltantes": 428,
+   "edificaciones_faltantes": 1227,
    "carpeta": "020551_balsapamba"
   },
   {
-   "codigo": "050250",
-   "parroquia": "La Maná",
-   "canton": "La Maná",
-   "provincia": "Cotopaxi",
+   "codigo": "070150",
+   "parroquia": "Machala",
+   "canton": "Machala",
+   "provincia": "El Oro",
    "listas": [
-    "reactiva"
+    "recientes"
    ],
-   "edificaciones_faltantes": 6247,
-   "carpeta": "050250_la_mana"
+   "edificaciones_faltantes": 10307,
+   "carpeta": "070150_machala"
   },
   {
-   "codigo": "060160",
-   "parroquia": "San Juan",
-   "canton": "Riobamba",
-   "provincia": "Chimborazo",
-   "listas": [
-    "reactiva"
-   ],
-   "edificaciones_faltantes": 2016,
-   "carpeta": "060160_san_juan"
-  },
-  {
-   "codigo": "080453",
-   "parroquia": "Malimpia",
-   "canton": "Quinindé",
+   "codigo": "080357",
+   "parroquia": "San Gregorio",
+   "canton": "Muisne",
    "provincia": "Esmeraldas",
    "listas": [
-    "preparacion"
+    "recurrentes"
    ],
-   "edificaciones_faltantes": 964,
-   "carpeta": "080453_malimpia"
+   "edificaciones_faltantes": 556,
+   "carpeta": "080357_san_gregorio"
+  },
+  {
+   "codigo": "090158",
+   "parroquia": "Tenguel",
+   "canton": "Guayaquil",
+   "provincia": "Guayas",
+   "listas": [
+    "recurrentes"
+   ],
+   "edificaciones_faltantes": 2068,
+   "carpeta": "090158_tenguel"
+  },
+  {
+   "codigo": "120550",
+   "parroquia": "Quevedo",
+   "canton": "Quevedo",
+   "provincia": "Los Ríos",
+   "listas": [
+    "recientes"
+   ],
+   "edificaciones_faltantes": 13878,
+   "carpeta": "120550_quevedo"
   },
   {
    "codigo": "121350",
@@ -129,13 +83,209 @@
    "canton": "Quinsaloma",
    "provincia": "Los Ríos",
    "listas": [
-    "reactiva"
+    "recurrentes"
    ],
-   "edificaciones_faltantes": 381,
+   "edificaciones_faltantes": 2364,
    "carpeta": "121350_quinsaloma"
+  },
+  {
+   "codigo": "130250",
+   "parroquia": "Calceta",
+   "canton": "Bolívar",
+   "provincia": "Manabí",
+   "listas": [
+    "recientes"
+   ],
+   "edificaciones_faltantes": 4574,
+   "carpeta": "130250_calceta"
+  },
+  {
+   "codigo": "240155",
+   "parroquia": "Simón Bolívar",
+   "canton": "Santa Elena",
+   "provincia": "Santa Elena",
+   "listas": [
+    "recurrentes"
+   ],
+   "edificaciones_faltantes": 992,
+   "carpeta": "240155_simon_bolivar"
+  },
+  {
+   "codigo": "240350",
+   "parroquia": "Salinas",
+   "canton": "Salinas",
+   "provincia": "Santa Elena",
+   "listas": [
+    "recientes",
+    "recurrentes"
+   ],
+   "edificaciones_faltantes": 13728,
+   "carpeta": "240350_salinas"
+  },
+  {
+   "codigo": "240351",
+   "parroquia": "Anconcito",
+   "canton": "Salinas",
+   "provincia": "Santa Elena",
+   "listas": [
+    "recientes"
+   ],
+   "edificaciones_faltantes": 4188,
+   "carpeta": "240351_anconcito"
+  },
+  {
+   "codigo": "240352",
+   "parroquia": "José Luis Tamayo",
+   "canton": "Salinas",
+   "provincia": "Santa Elena",
+   "listas": [
+    "recientes"
+   ],
+   "edificaciones_faltantes": 5592,
+   "carpeta": "240352_jose_luis_tamayo"
   }
  ],
- "otra_lista": [],
+ "salen": [
+  {
+   "codigo": "011551",
+   "parroquia": "El Carmen de Pijili",
+   "canton": "Camilo Ponce Enríquez",
+   "provincia": "Azuay",
+   "listas": [
+    "recurrentes"
+   ],
+   "edificaciones_faltantes": 1115,
+   "carpeta": "011551_el_carmen_de_pijili"
+  },
+  {
+   "codigo": "061050",
+   "parroquia": "Cumandá",
+   "canton": "Cumandá",
+   "provincia": "Chimborazo",
+   "listas": [
+    "recientes"
+   ],
+   "edificaciones_faltantes": 1030,
+   "carpeta": "061050_cumanda"
+  },
+  {
+   "codigo": "100250",
+   "parroquia": "Atuntaqui",
+   "canton": "Antonio Ante",
+   "provincia": "Imbabura",
+   "listas": [
+    "recientes"
+   ],
+   "edificaciones_faltantes": 5594,
+   "carpeta": "100250_atuntaqui"
+  },
+  {
+   "codigo": "110455",
+   "parroquia": "Pózul",
+   "canton": "Celica",
+   "provincia": "Loja",
+   "listas": [
+    "recientes"
+   ],
+   "edificaciones_faltantes": 887,
+   "carpeta": "110455_pozul"
+  },
+  {
+   "codigo": "111050",
+   "parroquia": "Alamor",
+   "canton": "Puyango",
+   "provincia": "Loja",
+   "listas": [
+    "recientes"
+   ],
+   "edificaciones_faltantes": 1249,
+   "carpeta": "111050_alamor"
+  },
+  {
+   "codigo": "111450",
+   "parroquia": "Pindal",
+   "canton": "Pindal",
+   "provincia": "Loja",
+   "listas": [
+    "recientes"
+   ],
+   "edificaciones_faltantes": 1406,
+   "carpeta": "111450_pindal"
+  },
+  {
+   "codigo": "121250",
+   "parroquia": "Mocache",
+   "canton": "Mocache",
+   "provincia": "Los Ríos",
+   "listas": [
+    "recientes"
+   ],
+   "edificaciones_faltantes": 1862,
+   "carpeta": "121250_mocache"
+  }
+ ],
+ "otra_lista": [
+  {
+   "codigo": "080450",
+   "parroquia": "Rosa Zárate",
+   "canton": "Quinindé",
+   "provincia": "Esmeraldas",
+   "listas": [
+    "recientes",
+    "recurrentes"
+   ],
+   "edificaciones_faltantes": 7740,
+   "carpeta": "080450_rosa_zarate",
+   "listas_nuevas": [
+    "recientes"
+   ]
+  },
+  {
+   "codigo": "120350",
+   "parroquia": "Montalvo",
+   "canton": "Montalvo",
+   "provincia": "Los Ríos",
+   "listas": [
+    "recientes",
+    "recurrentes"
+   ],
+   "edificaciones_faltantes": 4204,
+   "carpeta": "120350_montalvo",
+   "listas_nuevas": [
+    "recientes"
+   ]
+  },
+  {
+   "codigo": "170950",
+   "parroquia": "Puerto Quito",
+   "canton": "Puerto Quito",
+   "provincia": "Pichincha",
+   "listas": [
+    "recientes",
+    "recurrentes"
+   ],
+   "edificaciones_faltantes": 3309,
+   "carpeta": "170950_puerto_quito",
+   "listas_nuevas": [
+    "recientes"
+   ]
+  },
+  {
+   "codigo": "240153",
+   "parroquia": "Chanduy",
+   "canton": "Santa Elena",
+   "provincia": "Santa Elena",
+   "listas": [
+    "recientes",
+    "recurrentes"
+   ],
+   "edificaciones_faltantes": 3340,
+   "carpeta": "240153_chanduy",
+   "listas_nuevas": [
+    "recientes"
+   ]
+  }
+ ],
  "gran_escala": [
   {
    "codigo": "090150",
@@ -143,10 +293,9 @@
    "canton": "Guayaquil",
    "provincia": "Guayas",
    "listas": [
-    "reactiva",
-    "preparacion"
+    "recurrentes"
    ],
-   "edificaciones_faltantes": 294850,
+   "edificaciones_faltantes": 303277,
    "carpeta": null
   },
   {
@@ -155,10 +304,9 @@
    "canton": "Distrito Metropolitano de Quito",
    "provincia": "Pichincha",
    "listas": [
-    "reactiva",
-    "preparacion"
+    "recurrentes"
    ],
-   "edificaciones_faltantes": 206053,
+   "edificaciones_faltantes": 206046,
    "carpeta": null
   },
   {
@@ -167,10 +315,10 @@
    "canton": "Santo Domingo",
    "provincia": "Santo Domingo de los Tsáchilas",
    "listas": [
-    "reactiva",
-    "preparacion"
+    "recientes",
+    "recurrentes"
    ],
-   "edificaciones_faltantes": 74558,
+   "edificaciones_faltantes": 75315,
    "carpeta": null
   },
   {
@@ -179,10 +327,21 @@
    "canton": "Milagro",
    "provincia": "Guayas",
    "listas": [
-    "reactiva",
-    "preparacion"
+    "recurrentes"
    ],
-   "edificaciones_faltantes": 36664,
+   "edificaciones_faltantes": 36825,
+   "carpeta": null
+  },
+  {
+   "codigo": "240250",
+   "parroquia": "La Libertad",
+   "canton": "La Libertad",
+   "provincia": "Santa Elena",
+   "listas": [
+    "recientes",
+    "recurrentes"
+   ],
+   "edificaciones_faltantes": 29561,
    "carpeta": null
   },
   {
@@ -191,10 +350,9 @@
    "canton": "Machala",
    "provincia": "El Oro",
    "listas": [
-    "reactiva",
-    "preparacion"
+    "recurrentes"
    ],
-   "edificaciones_faltantes": 29061,
+   "edificaciones_faltantes": 29062,
    "carpeta": null
   },
   {
@@ -203,9 +361,9 @@
    "canton": "Quevedo",
    "provincia": "Los Ríos",
    "listas": [
-    "preparacion"
+    "recurrentes"
    ],
-   "edificaciones_faltantes": 26618,
+   "edificaciones_faltantes": 28564,
    "carpeta": null
   },
   {
@@ -214,9 +372,10 @@
    "canton": "Santa Elena",
    "provincia": "Santa Elena",
    "listas": [
-    "preparacion"
+    "recientes",
+    "recurrentes"
    ],
-   "edificaciones_faltantes": 21582,
+   "edificaciones_faltantes": 24145,
    "carpeta": null
   },
   {
@@ -225,9 +384,9 @@
    "canton": "Daule",
    "provincia": "Guayas",
    "listas": [
-    "preparacion"
+    "recurrentes"
    ],
-   "edificaciones_faltantes": 19444,
+   "edificaciones_faltantes": 20273,
    "carpeta": null
   }
  ],
@@ -264,7 +423,7 @@
     "servicio": "toma2020",
     "toma": "2020-12-01",
     "resolucion": "40 cm",
-    "cobertura_pct": 37.0,
+    "cobertura_pct": 43.0,
     "url": "https://www.geoportaligm.gob.ec/orto/toma2020/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20201201_rio_blanco_40cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    },
    {
@@ -312,6 +471,40 @@
     "url": "https://www.geoportaligm.gob.ec/orto/toma2021/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20210512_el_limon_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
+  "120850_vinces": [
+   {
+    "capa": "otf_uem3_20240905_la_carmela_30cm_5k",
+    "servicio": "toma2024",
+    "toma": "2024-09-05",
+    "resolucion": "30 cm",
+    "cobertura_pct": 47.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2024/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20240905_la_carmela_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "otf_iq180_20240314_la_palmita_20cm_5k",
+    "servicio": "toma2024",
+    "toma": "2024-03-14",
+    "resolucion": "20 cm",
+    "cobertura_pct": 9.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2024/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_iq180_20240314_la_palmita_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "otf_uxp_20200226_poza_seca_40cm_5k",
+    "servicio": "toma2020",
+    "toma": "2020-02-26",
+    "resolucion": "40 cm",
+    "cobertura_pct": 88.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2020/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20200226_poza_seca_40cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "vinces_2014",
+    "servicio": "igm",
+    "toma": "2014",
+    "resolucion": null,
+    "cobertura_pct": 89.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png8&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=vinces_2014&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   }
+  ],
   "020450_echeandia": [
    {
     "capa": "otf_uxp_20210512_el_limon_30cm_5k",
@@ -326,8 +519,78 @@
     "servicio": "toma2019",
     "toma": "2019-08-12",
     "resolucion": "50 cm",
-    "cobertura_pct": 20.0,
+    "cobertura_pct": 22.0,
     "url": "https://www.geoportaligm.gob.ec/orto/toma2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otsat_phr1b_20190812_santo_domingo_5_50cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   }
+  ],
+  "240153_chanduy": [
+   {
+    "capa": "otf_iq180_20190815_chanduy_bq22_30cm_5k",
+    "servicio": "toma2019",
+    "toma": "2019-08-15",
+    "resolucion": "30 cm",
+    "cobertura_pct": 18.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_iq180_20190815_chanduy_bq22_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "otf_iq180_20190812_zapotal_bq24_30cm_5k",
+    "servicio": "toma2019",
+    "toma": "2019-08-12",
+    "resolucion": "30 cm",
+    "cobertura_pct": 7.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_iq180_20190812_zapotal_bq24_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "santa_elena_cerecita",
+    "servicio": "igm",
+    "toma": "2016",
+    "resolucion": null,
+    "cobertura_pct": 12.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png8&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=santa_elena_cerecita&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "santa_elena_2014",
+    "servicio": "igm",
+    "toma": "2014",
+    "resolucion": null,
+    "cobertura_pct": 90.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png8&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=santa_elena_2014&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   }
+  ],
+  "120250_baba": [
+   {
+    "capa": "otf_uem3_20260417_12_la_paila_20cm_5k",
+    "servicio": "toma2026",
+    "toma": "2026-04-17",
+    "resolucion": "20 cm",
+    "cobertura_pct": 37.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2026/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20260417_12_la_paila_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   }
+  ],
+  "120350_montalvo": [
+   {
+    "capa": "otf_uem3_20240319_montalvo_20cm_5k",
+    "servicio": "toma2024",
+    "toma": "2024-03-19",
+    "resolucion": "20 cm",
+    "cobertura_pct": 83.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2024/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20240319_montalvo_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "SEMP-GU-MONTALVO_14CM_RGB",
+    "servicio": "igm2018",
+    "toma": "2018",
+    "resolucion": "14 cm",
+    "cobertura_pct": 44.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm2018/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=SEMP-GU-MONTALVO_14CM_RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "chillanes_2015",
+    "servicio": "igm",
+    "toma": "2015",
+    "resolucion": null,
+    "cobertura_pct": 13.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=chillanes_2015&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
   "020750_las_naves": [
@@ -348,48 +611,22 @@
     "url": "https://www.geoportaligm.gob.ec/orto/igm2018/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=TA-3-14CM_BLOQUE_2_RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
-  "120250_baba": [
+  "080450_rosa_zarate": [
    {
-    "capa": "otf_uem3_20260417_12_la_paila_20cm_5k",
-    "servicio": "toma2026",
-    "toma": "2026-04-17",
-    "resolucion": "20 cm",
-    "cobertura_pct": 37.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2026/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20260417_12_la_paila_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   }
-  ],
-  "120850_vinces": [
-   {
-    "capa": "otf_uem3_20240905_la_carmela_30cm_5k",
-    "servicio": "toma2024",
-    "toma": "2024-09-05",
-    "resolucion": "30 cm",
-    "cobertura_pct": 43.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2024/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20240905_la_carmela_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    "capa": "C1_14CM_QUININDE_RGB",
+    "servicio": "igm2018",
+    "toma": "2018",
+    "resolucion": "14 cm",
+    "cobertura_pct": 59.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm2018/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=C1_14CM_QUININDE_RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    },
    {
-    "capa": "otf_iq180_20240314_la_palmita_20cm_5k",
-    "servicio": "toma2024",
-    "toma": "2024-03-14",
-    "resolucion": "20 cm",
-    "cobertura_pct": 11.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2024/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_iq180_20240314_la_palmita_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "otf_uxp_20200226_poza_seca_40cm_5k",
-    "servicio": "toma2020",
-    "toma": "2020-02-26",
-    "resolucion": "40 cm",
-    "cobertura_pct": 86.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2020/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20200226_poza_seca_40cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "vinces_2014",
+    "capa": "viche_mirador",
     "servicio": "igm",
-    "toma": "2014",
+    "toma": "2016",
     "resolucion": null,
-    "cobertura_pct": 88.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png8&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=vinces_2014&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    "cobertura_pct": 36.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=viche_mirador&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
   "091850_santa_lucia": [
@@ -398,7 +635,7 @@
     "servicio": "toma2026",
     "toma": "2026-04-24",
     "resolucion": "20 cm",
-    "cobertura_pct": 35.0,
+    "cobertura_pct": 36.0,
     "url": "https://www.geoportaligm.gob.ec/orto/toma2026/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20260424_09_daule_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    },
    {
@@ -406,7 +643,7 @@
     "servicio": "toma2025",
     "toma": "2025-05-02",
     "resolucion": "20 cm",
-    "cobertura_pct": 67.0,
+    "cobertura_pct": 64.0,
     "url": "https://www.geoportaligm.gob.ec/orto/toma2025/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20250502_09_palestina_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    },
    {
@@ -414,150 +651,88 @@
     "servicio": "toma2025",
     "toma": "2025-05-02",
     "resolucion": "20 cm",
-    "cobertura_pct": 47.0,
+    "cobertura_pct": 49.0,
     "url": "https://www.geoportaligm.gob.ec/orto/toma2025/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20250502_09_chonana_vieja_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
-  "120350_montalvo": [
+  "240152_colonche": [
    {
-    "capa": "otf_uem3_20240319_montalvo_20cm_5k",
-    "servicio": "toma2024",
-    "toma": "2024-03-19",
-    "resolucion": "20 cm",
-    "cobertura_pct": 82.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2024/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20240319_montalvo_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "SEMP-GU-MONTALVO_14CM_RGB",
-    "servicio": "igm2018",
-    "toma": "2018",
-    "resolucion": "14 cm",
-    "cobertura_pct": 48.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm2018/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=SEMP-GU-MONTALVO_14CM_RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "chillanes_2015",
-    "servicio": "igm",
-    "toma": "2015",
-    "resolucion": null,
-    "cobertura_pct": 14.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=chillanes_2015&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   }
-  ],
-  "120752_zapotal": [
-   {
-    "capa": "otf_uxp_20210428_zapotal_b_30cm_25k",
+    "capa": "otf_uxp_20210412_delicias_40cm_5k",
     "servicio": "toma2021",
-    "toma": "2021-04-28",
-    "resolucion": "30 cm",
-    "cobertura_pct": 37.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2021/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20210428_zapotal_b_30cm_25k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "otf_uxp_20190906_mocache_50cm_25k",
-    "servicio": "toma2019",
-    "toma": "2019-09-06",
-    "resolucion": "50 cm",
-    "cobertura_pct": 26.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20190906_mocache_50cm_25k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   }
-  ],
-  "011551_el_carmen_de_pijili": [
-   {
-    "capa": "NVI_B1A_C_25CM_RGB",
-    "servicio": "igm2019",
-    "toma": "2019",
-    "resolucion": "25 cm",
-    "cobertura_pct": 6.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=NVI_B1A_C_25CM_RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "GUALLETURO-PIJILI (S7_BLOQUE1)_RGB",
-    "servicio": "igm2017",
-    "toma": "2017",
-    "resolucion": null,
-    "cobertura_pct": 57.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm2017/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=GUALLETURO-PIJILI%20%28S7_BLOQUE1%29_RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   }
-  ],
-  "080450_rosa_zarate": [
-   {
-    "capa": "C1_14CM_QUININDE_RGB",
-    "servicio": "igm2018",
-    "toma": "2018",
-    "resolucion": "14 cm",
-    "cobertura_pct": 62.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm2018/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=C1_14CM_QUININDE_RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "viche_mirador",
-    "servicio": "igm",
-    "toma": "2016",
-    "resolucion": null,
-    "cobertura_pct": 48.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=viche_mirador&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   }
-  ],
-  "240153_chanduy": [
-   {
-    "capa": "otf_iq180_20190815_chanduy_bq22_30cm_5k",
-    "servicio": "toma2019",
-    "toma": "2019-08-15",
-    "resolucion": "30 cm",
-    "cobertura_pct": 20.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_iq180_20190815_chanduy_bq22_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "santa_elena_cerecita",
-    "servicio": "igm",
-    "toma": "2016",
-    "resolucion": null,
-    "cobertura_pct": 11.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png8&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=santa_elena_cerecita&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    "toma": "2021-04-12",
+    "resolucion": "40 cm",
+    "cobertura_pct": 9.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2021/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20210412_delicias_40cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    },
    {
     "capa": "santa_elena_2014",
     "servicio": "igm",
     "toma": "2014",
     "resolucion": null,
-    "cobertura_pct": 91.0,
+    "cobertura_pct": 100.0,
     "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png8&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=santa_elena_2014&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
-  "010157_molleturo": [
+  "170950_puerto_quito": [
    {
-    "capa": "otf_uxp_20201125_miguir_30cm_5k",
-    "servicio": "toma2020",
-    "toma": "2020-11-25",
-    "resolucion": "30 cm",
-    "cobertura_pct": 25.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2020/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20201125_miguir_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "GUALLETURO-PIJILI (S7_BLOQUE1)_RGB",
-    "servicio": "igm2017",
-    "toma": "2017",
-    "resolucion": null,
-    "cobertura_pct": 23.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm2017/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=GUALLETURO-PIJILI%20%28S7_BLOQUE1%29_RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "NV-D3",
-    "servicio": "proyecto_sigtierras",
-    "toma": "—",
-    "resolucion": null,
-    "cobertura_pct": 30.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/proyecto_sigtierras/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=NV-D3&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    "capa": "otf_iq180_20220823_palestina_20cm_25k",
+    "servicio": "toma2022",
+    "toma": "2022-08-23",
+    "resolucion": "20 cm",
+    "cobertura_pct": 10.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2022/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_iq180_20220823_palestina_20cm_25k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
-  "091350_palestina": [
+  "121350_quinsaloma": [
    {
-    "capa": "otf_uem3_20250502_09_palestina_20cm_5k",
-    "servicio": "toma2025",
-    "toma": "2025-05-02",
+    "capa": "otf_uem3_20241008_valencia_20cm_5k",
+    "servicio": "toma2024",
+    "toma": "2024-10-08",
     "resolucion": "20 cm",
-    "cobertura_pct": 98.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2025/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20250502_09_palestina_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    "cobertura_pct": 69.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2024/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20241008_valencia_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "otf_uxp_20190906_mocache_50cm_25k",
+    "servicio": "toma2019",
+    "toma": "2019-09-06",
+    "resolucion": "50 cm",
+    "cobertura_pct": 10.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20190906_mocache_50cm_25k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "TA-3-14CM_BLOQUE_2_RGB",
+    "servicio": "igm2018",
+    "toma": "2018",
+    "resolucion": "14 cm",
+    "cobertura_pct": 22.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm2018/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=TA-3-14CM_BLOQUE_2_RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   }
+  ],
+  "240155_simon_bolivar": [
+   {
+    "capa": "SENPC4_SIMON BOLIVAR_RGB",
+    "servicio": "igm",
+    "toma": "2017",
+    "resolucion": null,
+    "cobertura_pct": 50.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=SENPC4_SIMON%20BOLIVAR_RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "santa_elena_2014",
+    "servicio": "igm",
+    "toma": "2014",
+    "resolucion": null,
+    "cobertura_pct": 40.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png8&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=santa_elena_2014&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "canton_guayaquil_2011",
+    "servicio": "igm",
+    "toma": "2011",
+    "resolucion": null,
+    "cobertura_pct": 100.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=canton_guayaquil_2011&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
   "091950_el_salitre": [
@@ -578,14 +753,22 @@
     "url": "https://www.geoportaligm.gob.ec/orto/toma2025/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20250521_09_el_salitre_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
-  "240152_colonche": [
+  "120752_zapotal": [
    {
-    "capa": "santa_elena_2014",
-    "servicio": "igm",
-    "toma": "2014",
-    "resolucion": null,
-    "cobertura_pct": 100.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png8&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=santa_elena_2014&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    "capa": "otf_uxp_20210428_zapotal_b_30cm_25k",
+    "servicio": "toma2021",
+    "toma": "2021-04-28",
+    "resolucion": "30 cm",
+    "cobertura_pct": 37.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2021/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20210428_zapotal_b_30cm_25k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "otf_uxp_20190906_mocache_50cm_25k",
+    "servicio": "toma2019",
+    "toma": "2019-09-06",
+    "resolucion": "50 cm",
+    "cobertura_pct": 26.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20190906_mocache_50cm_25k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
   "090550_colimes": [
@@ -594,15 +777,23 @@
     "servicio": "toma2025",
     "toma": "2025-05-07",
     "resolucion": "20 cm",
-    "cobertura_pct": 72.0,
+    "cobertura_pct": 65.0,
     "url": "https://www.geoportaligm.gob.ec/orto/toma2025/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20250507_09_colimes_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "otf_uem3_20250507_09_guale_20cm_5k",
+    "servicio": "toma2025",
+    "toma": "2025-05-07",
+    "resolucion": "20 cm",
+    "cobertura_pct": 10.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2025/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20250507_09_guale_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    },
    {
     "capa": "otf_uem3_20250502_09_palestina_20cm_5k",
     "servicio": "toma2025",
     "toma": "2025-05-02",
     "resolucion": "20 cm",
-    "cobertura_pct": 42.0,
+    "cobertura_pct": 39.0,
     "url": "https://www.geoportaligm.gob.ec/orto/toma2025/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20250502_09_palestina_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    },
    {
@@ -610,8 +801,29 @@
     "servicio": "toma2020",
     "toma": "2020-11-12",
     "resolucion": "30 cm",
-    "cobertura_pct": 98.0,
+    "cobertura_pct": 89.0,
     "url": "https://www.geoportaligm.gob.ec/orto/toma2020/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20201112_colimes_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   }
+  ],
+  "020551_balsapamba": [],
+  "091350_palestina": [
+   {
+    "capa": "otf_uem3_20250502_09_palestina_20cm_5k",
+    "servicio": "toma2025",
+    "toma": "2025-05-02",
+    "resolucion": "20 cm",
+    "cobertura_pct": 98.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2025/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20250502_09_palestina_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   }
+  ],
+  "240350_salinas": [
+   {
+    "capa": "SALINAS",
+    "servicio": "igm2019",
+    "toma": "2019",
+    "resolucion": null,
+    "cobertura_pct": 100.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=SALINAS&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
   "020150_guaranda": [
@@ -620,7 +832,7 @@
     "servicio": "toma2021",
     "toma": "2021-05-12",
     "resolucion": "30 cm",
-    "cobertura_pct": 42.0,
+    "cobertura_pct": 46.0,
     "url": "https://www.geoportaligm.gob.ec/orto/toma2021/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20210512_el_limon_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    },
    {
@@ -628,7 +840,7 @@
     "servicio": "toma2020",
     "toma": "2020-11-06",
     "resolucion": "30 cm",
-    "cobertura_pct": 18.0,
+    "cobertura_pct": 17.0,
     "url": "https://www.geoportaligm.gob.ec/orto/toma2020/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20201106_sinche_chico_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    },
    {
@@ -636,16 +848,8 @@
     "servicio": "toma2019",
     "toma": "2019-09-10",
     "resolucion": "20 cm",
-    "cobertura_pct": 40.0,
+    "cobertura_pct": 37.0,
     "url": "https://www.geoportaligm.gob.ec/orto/toma2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20190910_san_simon_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "guaranda_2014",
-    "servicio": "igm",
-    "toma": "2014",
-    "resolucion": null,
-    "cobertura_pct": 74.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png8&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=guaranda_2014&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
   "091450_pedro_carbo": [
@@ -666,14 +870,30 @@
     "url": "https://www.geoportaligm.gob.ec/orto/toma2025/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20250821_09_valle_de_la_virgen_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
-  "170950_puerto_quito": [
+  "010157_molleturo": [
    {
-    "capa": "otf_iq180_20220823_palestina_20cm_25k",
-    "servicio": "toma2022",
-    "toma": "2022-08-23",
-    "resolucion": "20 cm",
-    "cobertura_pct": 11.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2022/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_iq180_20220823_palestina_20cm_25k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    "capa": "otf_uxp_20201125_miguir_30cm_5k",
+    "servicio": "toma2020",
+    "toma": "2020-11-25",
+    "resolucion": "30 cm",
+    "cobertura_pct": 20.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2020/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20201125_miguir_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "GUALLETURO-PIJILI (S7_BLOQUE1)_RGB",
+    "servicio": "igm2017",
+    "toma": "2017",
+    "resolucion": null,
+    "cobertura_pct": 9.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm2017/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=GUALLETURO-PIJILI%20%28S7_BLOQUE1%29_RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "NV-D3",
+    "servicio": "proyecto_sigtierras",
+    "toma": "—",
+    "resolucion": null,
+    "cobertura_pct": 14.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/proyecto_sigtierras/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=NV-D3&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
   "120153_febres_cordero": [
@@ -708,7 +928,7 @@
     "servicio": "toma2020",
     "toma": "2020-12-01",
     "resolucion": "40 cm",
-    "cobertura_pct": 9.0,
+    "cobertura_pct": 8.0,
     "url": "https://www.geoportaligm.gob.ec/orto/toma2020/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20201201_rio_blanco_40cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    },
    {
@@ -716,48 +936,58 @@
     "servicio": "igm",
     "toma": "2014",
     "resolucion": null,
-    "cobertura_pct": 27.0,
+    "cobertura_pct": 30.0,
     "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png8&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=santa_elena_2014&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
-  "121250_mocache": [
+  "240351_anconcito": [
    {
-    "capa": "otf_uxp_20210428_zapotal_30cm_5k",
-    "servicio": "toma2021",
-    "toma": "2021-04-28",
-    "resolucion": "30 cm",
-    "cobertura_pct": 26.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2021/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20210428_zapotal_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "otf_uxp_20200223_mocache_30cm_5k",
-    "servicio": "toma2020",
-    "toma": "2020-02-23",
-    "resolucion": "30 cm",
-    "cobertura_pct": 74.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2020/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20200223_mocache_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   }
-  ],
-  "061050_cumanda": [
-   {
-    "capa": "chillanes_2015",
-    "servicio": "igm",
-    "toma": "2015",
+    "capa": "SALINAS",
+    "servicio": "igm2019",
+    "toma": "2019",
     "resolucion": null,
-    "cobertura_pct": 71.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=chillanes_2015&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    "cobertura_pct": 100.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=SALINAS&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
   "120651_ricaurte": [],
-  "070950_pasaje": [],
-  "111450_pindal": [
+  "240352_jose_luis_tamayo": [
    {
-    "capa": "MVII_B2B_D_20CM RGB",
+    "capa": "SALINAS",
     "servicio": "igm2019",
     "toma": "2019",
+    "resolucion": null,
+    "cobertura_pct": 100.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=SALINAS&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   }
+  ],
+  "120950_palenque": [
+   {
+    "capa": "vinces_2014",
+    "servicio": "igm",
+    "toma": "2014",
+    "resolucion": null,
+    "cobertura_pct": 20.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png8&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=vinces_2014&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   }
+  ],
+  "070950_pasaje": [],
+  "090158_tenguel": [
+   {
+    "capa": "otf_uem3_20260305_09_san_francisco_20cm_5k",
+    "servicio": "toma2026",
+    "toma": "2026-03-05",
     "resolucion": "20 cm",
-    "cobertura_pct": 99.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=MVII_B2B_D_20CM%20RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    "cobertura_pct": 85.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2026/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20260305_09_san_francisco_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "otf_uem3_20260227_09_balao_20cm_5k",
+    "servicio": "toma2026",
+    "toma": "2026-02-27",
+    "resolucion": "20 cm",
+    "cobertura_pct": 73.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2026/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20260227_09_balao_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
   "090350_balao": [
@@ -787,49 +1017,54 @@
    }
   ],
   "131950_puerto_lopez": [],
-  "111050_alamor": [
+  "080357_san_gregorio": [
    {
-    "capa": "MVII_B2B_D_20CM RGB",
-    "servicio": "igm2019",
-    "toma": "2019",
-    "resolucion": "20 cm",
-    "cobertura_pct": 74.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=MVII_B2B_D_20CM%20RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "NVII-A1A_C_25cm_RGB",
-    "servicio": "igm2019",
-    "toma": "2019",
-    "resolucion": "25 cm",
-    "cobertura_pct": 45.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=NVII-A1A_C_25cm_RGB&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
-   {
-    "capa": "MVI-F4B-D_20CM_RGB_A",
-    "servicio": "igm2018",
-    "toma": "2018",
+    "capa": "otf_uem3_20240327_bolivar_20cm_5k",
+    "servicio": "toma2024",
+    "toma": "2024-03-27",
     "resolucion": "20 cm",
     "cobertura_pct": 58.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm2018/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=MVI-F4B-D_20CM_RGB_A&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2024/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20240327_bolivar_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   },
+   {
+    "capa": "Esmeraldas_14",
+    "servicio": "igm",
+    "toma": "2016",
+    "resolucion": null,
+    "cobertura_pct": 86.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=Esmeraldas_14&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ],
   "200351_bella_vista": [],
-  "100250_atuntaqui": [
+  "011550_camilo_ponce_enriquez": [],
+  "120550_quevedo": [
    {
-    "capa": "otf_uxp_20201108_san_pablo_30cm_5k",
-    "servicio": "toma2020",
-    "toma": "2020-11-08",
+    "capa": "otf_uxp_20190906_el_porvenir_30cm_5k",
+    "servicio": "toma2019",
+    "toma": "2019-09-06",
     "resolucion": "30 cm",
-    "cobertura_pct": 86.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/toma2020/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20201108_san_pablo_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
-   },
+    "cobertura_pct": 100.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uxp_20190906_el_porvenir_30cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   }
+  ],
+  "130250_calceta": [
    {
-    "capa": "antonio_ante_2017_10_14",
-    "servicio": "igm",
-    "toma": "2017-10-14",
+    "capa": "otf_uem3_20241012_calceta_20cm_5k",
+    "servicio": "toma2024",
+    "toma": "2024-10-12",
+    "resolucion": "20 cm",
+    "cobertura_pct": 100.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/toma2024/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=otf_uem3_20241012_calceta_20cm_5k&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+   }
+  ],
+  "070150_machala": [
+   {
+    "capa": "OTF_NVI-A3a-A1c_MACHALA_BQ6",
+    "servicio": "igm2019",
+    "toma": "2019",
     "resolucion": null,
-    "cobertura_pct": 94.0,
-    "url": "https://www.geoportaligm.gob.ec/orto/igm/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=antonio_ante_2017_10_14&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    "cobertura_pct": 100.0,
+    "url": "https://www.geoportaligm.gob.ec/orto/igm2019/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=OTF_NVI-A3a-A1c_MACHALA_BQ6&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
    }
   ]
  }

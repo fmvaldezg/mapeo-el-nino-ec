@@ -1,20 +1,20 @@
 # Puerto López (Puerto López, Manabí)
 
-**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-14 · lista reactiva: puesto 14 de 20 · código DPA 131950
+**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-21 · recientes: puesto 15 de 23 · código DPA 131950
 
 ![Mapa del área propuesta](mapa.svg)
 
 ## Por qué
 
-- **Temporada (desde 2026-09-01):** 8 eventos en 4 semanas distintas (SNGR: 8, prensa: 0); el último, el 2026-12-13.
-- **Últimos 21 días:** 4 eventos.
-- **Tipos:** Inundación (4), Erosión hídrica (1), Hundimiento (1), Lluvias intensas (1), Deslizamiento (1).
-- **Afectación reportada en la temporada:** 400 personas afectadas o damnificadas, 65 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
-- **El Niño:** 8 de 8 eventos de la SNGR cumplen su criterio de El Niño.
+- **Temporada (desde 2026-09-01):** 9 eventos en 5 semanas distintas (SNGR: 9, prensa: 0); el último, el 2026-12-18.
+- **Últimos 21 días:** 5 eventos.
+- **Tipos:** Inundación (5), Erosión hídrica (1), Hundimiento (1), Lluvias intensas (1), Deslizamiento (1).
+- **Afectación reportada en la temporada:** 413 personas afectadas o damnificadas, 65 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
+- **El Niño:** 9 de 9 eventos de la SNGR cumplen su criterio de El Niño.
 
 ## Qué falta en OSM
 
-Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) y OSM del 2026-12-14.
+Medido dentro del área propuesta, con edificaciones de Overture (2026-12-16.0) y OSM del 2026-12-20.
 
 | | Área propuesta |
 |---|---:|
@@ -40,18 +40,18 @@ Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) 
 
 ## Ortofotos del IGM
 
-No hay ortofotos del IGM publicadas que cubran el área (catálogo del 2026-12-14). Usar las imágenes que ofrece el editor.
+No hay ortofotos del IGM publicadas que cubran el área (catálogo del 2026-12-21). Usar las imágenes que ofrece el editor.
 
 ## Eventos más recientes de la SNGR
 
 | Fecha | Tipo | Lugar | Fuente |
 |---|---|---|---|
-| 2026-12-13 | Erosión Hídrica | Sector Martha de Roldos | SNGR (NINO_3078) |
-| 2026-12-13 | Hundimiento | Sector Jonas Gonzales | SNGR (NINO_3075) |
-| 2026-12-09 | Inundación | Varios Sectores | SNGR (NINO_3010) |
-| 2026-12-08 | Inundación | Varios sectores | SNGR (NINO_2973) |
-| 2026-11-20 | Lluvias Intensas | Cdla Luis Gencon | SNGR (NINO_2068) |
-| 2026-11-05 | Deslizamiento | Platanales | SNGR (NINO_1572) |
+| 2026-12-18 | Inundación | varios sectores | SNGR (NINO_3352) |
+| 2026-12-13 | Erosión Hídrica | Sector Martha de Roldos | SNGR (NINO_3153) |
+| 2026-12-13 | Hundimiento | Sector Jonas Gonzales | SNGR (NINO_3149) |
+| 2026-12-09 | Inundación | Varios Sectores | SNGR (NINO_3081) |
+| 2026-12-08 | Inundación | Varios sectores | SNGR (NINO_3043) |
+| 2026-11-20 | Lluvias Intensas | Cdla Luis Gencon | SNGR (NINO_2100) |
 
 ---
 

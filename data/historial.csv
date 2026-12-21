@@ -1,129 +1,223 @@
 ﻿hasta,categoria,codigo_dpa_parroquia,parroquia,canton,provincia,listas,edificaciones_faltantes,carpeta
-2026-12-11,candidata,010157,Molleturo,Cuenca,Azuay,reactiva,316,010157_molleturo
-2026-12-11,candidata,011551,El Carmen de Pijili,Camilo Ponce Enríquez,Azuay,preparacion,1115,011551_el_carmen_de_pijili
-2026-12-11,candidata,020150,Guaranda,Guaranda,Bolívar,preparacion,8303,020150_guaranda
-2026-12-11,candidata,020251,San José del Tambo,Chillanes,Bolívar,reactiva,691,020251_san_jose_del_tambo
-2026-12-11,candidata,020450,Echeandía,Echeandía,Bolívar,reactiva; preparacion,3563,020450_echeandia
-2026-12-11,candidata,020551,Balsapamba,San Miguel,Bolívar,reactiva,428,020551_balsapamba
-2026-12-11,candidata,020650,Caluma,Caluma,Bolívar,reactiva; preparacion,2129,020650_caluma
-2026-12-11,candidata,020750,Las Naves,Las Naves,Bolívar,reactiva; preparacion,1181,020750_las_naves
-2026-12-11,candidata,040251,García Moreno,Bolívar,Carchi,reactiva,400,040251_garcia_moreno
-2026-12-11,candidata,050250,La Maná,La Maná,Cotopaxi,reactiva,6247,050250_la_mana
-2026-12-11,candidata,060160,San Juan,Riobamba,Chimborazo,reactiva,2016,060160_san_juan
-2026-12-11,candidata,061050,Cumandá,Cumandá,Chimborazo,reactiva,1078,061050_cumanda
-2026-12-11,candidata,070950,Pasaje,Pasaje,El Oro,reactiva; preparacion,13643,070950_pasaje
-2026-12-11,candidata,080450,Rosa Zárate,Quinindé,Esmeraldas,preparacion,7532,080450_rosa_zarate
-2026-12-11,candidata,080453,Malimpia,Quinindé,Esmeraldas,preparacion,964,080453_malimpia
-2026-12-11,candidata,090350,Balao,Balao,Guayas,preparacion,2791,090350_balao
-2026-12-11,candidata,091350,Palestina,Palestina,Guayas,preparacion,4290,091350_palestina
-2026-12-11,candidata,091450,Pedro Carbo,Pedro Carbo,Guayas,reactiva; preparacion,6830,091450_pedro_carbo
-2026-12-11,candidata,111050,Alamor,Puyango,Loja,reactiva,2346,111050_alamor
-2026-12-11,candidata,111450,Pindal,Pindal,Loja,reactiva,1406,111450_pindal
-2026-12-11,candidata,120153,Febres Cordero,Babahoyo,Los Ríos,reactiva; preparacion,1949,120153_febres_cordero
-2026-12-11,candidata,120154,Pimocha,Babahoyo,Los Ríos,reactiva; preparacion,2583,120154_pimocha
-2026-12-11,candidata,120250,Baba,Baba,Los Ríos,preparacion,3631,120250_baba
-2026-12-11,candidata,120350,Montalvo,Montalvo,Los Ríos,reactiva; preparacion,3885,120350_montalvo
-2026-12-11,candidata,120650,Catarama,Urdaneta,Los Ríos,reactiva; preparacion,888,120650_catarama
-2026-12-11,candidata,120651,Ricaurte,Urdaneta,Los Ríos,reactiva; preparacion,2860,120651_ricaurte
-2026-12-11,candidata,120752,Zapotal,Ventanas,Los Ríos,preparacion,1283,120752_zapotal
-2026-12-11,candidata,120850,Vinces,Vinces,Los Ríos,preparacion,7835,120850_vinces
-2026-12-11,candidata,121250,Mocache,Mocache,Los Ríos,reactiva; preparacion,4204,121250_mocache
-2026-12-11,candidata,121350,Quinsaloma,Quinsaloma,Los Ríos,reactiva,381,121350_quinsaloma
-2026-12-11,candidata,131952,Salango,Puerto López,Manabí,preparacion,1633,131952_salango
-2026-12-11,candidata,170950,Puerto Quito,Puerto Quito,Pichincha,preparacion,3085,170950_puerto_quito
-2026-12-11,candidata,200351,Bella Vista,Santa Cruz,Galápagos,preparacion,1370,200351_bella_vista
-2026-12-11,candidata,240152,Colonche,Santa Elena,Santa Elena,reactiva; preparacion,7152,240152_colonche
-2026-12-11,candidata,240154,Manglaralto,Santa Elena,Santa Elena,reactiva; preparacion,7912,240154_manglaralto
-2026-12-11,gran_escala,070150,Machala,Machala,El Oro,reactiva; preparacion,28386,
-2026-12-11,gran_escala,090150,Guayaquil,Guayaquil,Guayas,reactiva; preparacion,293800,
-2026-12-11,gran_escala,090650,Daule,Daule,Guayas,preparacion,19444,
-2026-12-11,gran_escala,091050,Milagro,Milagro,Guayas,reactiva; preparacion,36664,
-2026-12-11,gran_escala,120550,Quevedo,Quevedo,Los Ríos,preparacion,19529,
-2026-12-11,gran_escala,170150,Quito,Distrito Metropolitano de Quito,Pichincha,reactiva; preparacion,205374,
-2026-12-11,gran_escala,230150,Santo Domingo de los Colorados,Santo Domingo,Santo Domingo de los Tsáchilas,reactiva; preparacion,73645,
-2026-12-11,gran_escala,240150,Santa Elena,Santa Elena,Santa Elena,preparacion,21244,
-2026-12-12,candidata,010157,Molleturo,Cuenca,Azuay,reactiva; preparacion,1692,010157_molleturo
-2026-12-12,candidata,011551,El Carmen de Pijili,Camilo Ponce Enríquez,Azuay,preparacion,1115,011551_el_carmen_de_pijili
-2026-12-12,candidata,020150,Guaranda,Guaranda,Bolívar,preparacion,8303,020150_guaranda
-2026-12-12,candidata,020251,San José del Tambo,Chillanes,Bolívar,reactiva,691,020251_san_jose_del_tambo
-2026-12-12,candidata,020450,Echeandía,Echeandía,Bolívar,reactiva; preparacion,3563,020450_echeandia
-2026-12-12,candidata,020551,Balsapamba,San Miguel,Bolívar,reactiva,428,020551_balsapamba
-2026-12-12,candidata,020650,Caluma,Caluma,Bolívar,reactiva; preparacion,2129,020650_caluma
-2026-12-12,candidata,020750,Las Naves,Las Naves,Bolívar,reactiva; preparacion,1181,020750_las_naves
-2026-12-12,candidata,050250,La Maná,La Maná,Cotopaxi,reactiva,6247,050250_la_mana
-2026-12-12,candidata,060160,San Juan,Riobamba,Chimborazo,reactiva,2016,060160_san_juan
-2026-12-12,candidata,061050,Cumandá,Cumandá,Chimborazo,reactiva,1079,061050_cumanda
-2026-12-12,candidata,070950,Pasaje,Pasaje,El Oro,reactiva; preparacion,13643,070950_pasaje
-2026-12-12,candidata,080450,Rosa Zárate,Quinindé,Esmeraldas,preparacion,7532,080450_rosa_zarate
-2026-12-12,candidata,080453,Malimpia,Quinindé,Esmeraldas,preparacion,964,080453_malimpia
-2026-12-12,candidata,090350,Balao,Balao,Guayas,preparacion,2791,090350_balao
-2026-12-12,candidata,091350,Palestina,Palestina,Guayas,preparacion,4290,091350_palestina
-2026-12-12,candidata,091450,Pedro Carbo,Pedro Carbo,Guayas,reactiva; preparacion,6830,091450_pedro_carbo
-2026-12-12,candidata,091850,Santa Lucía,Santa Lucía,Guayas,preparacion,5047,091850_santa_lucia
-2026-12-12,candidata,111050,Alamor,Puyango,Loja,reactiva,2346,111050_alamor
-2026-12-12,candidata,111450,Pindal,Pindal,Loja,reactiva,1406,111450_pindal
-2026-12-12,candidata,120153,Febres Cordero,Babahoyo,Los Ríos,reactiva; preparacion,1949,120153_febres_cordero
-2026-12-12,candidata,120154,Pimocha,Babahoyo,Los Ríos,reactiva; preparacion,2583,120154_pimocha
-2026-12-12,candidata,120250,Baba,Baba,Los Ríos,preparacion,3631,120250_baba
-2026-12-12,candidata,120350,Montalvo,Montalvo,Los Ríos,reactiva; preparacion,3885,120350_montalvo
-2026-12-12,candidata,120650,Catarama,Urdaneta,Los Ríos,reactiva; preparacion,888,120650_catarama
-2026-12-12,candidata,120651,Ricaurte,Urdaneta,Los Ríos,reactiva; preparacion,2860,120651_ricaurte
-2026-12-12,candidata,120752,Zapotal,Ventanas,Los Ríos,preparacion,1312,120752_zapotal
-2026-12-12,candidata,120850,Vinces,Vinces,Los Ríos,preparacion,7850,120850_vinces
-2026-12-12,candidata,121250,Mocache,Mocache,Los Ríos,reactiva,4047,121250_mocache
-2026-12-12,candidata,121350,Quinsaloma,Quinsaloma,Los Ríos,reactiva,381,121350_quinsaloma
-2026-12-12,candidata,131952,Salango,Puerto López,Manabí,reactiva; preparacion,1633,131952_salango
-2026-12-12,candidata,170950,Puerto Quito,Puerto Quito,Pichincha,preparacion,3212,170950_puerto_quito
-2026-12-12,candidata,200351,Bella Vista,Santa Cruz,Galápagos,preparacion,1370,200351_bella_vista
-2026-12-12,candidata,240152,Colonche,Santa Elena,Santa Elena,reactiva; preparacion,7152,240152_colonche
-2026-12-12,candidata,240154,Manglaralto,Santa Elena,Santa Elena,reactiva; preparacion,7912,240154_manglaralto
-2026-12-12,gran_escala,070150,Machala,Machala,El Oro,reactiva; preparacion,29061,
-2026-12-12,gran_escala,090150,Guayaquil,Guayaquil,Guayas,reactiva; preparacion,294850,
-2026-12-12,gran_escala,090650,Daule,Daule,Guayas,preparacion,19444,
-2026-12-12,gran_escala,091050,Milagro,Milagro,Guayas,reactiva; preparacion,36664,
-2026-12-12,gran_escala,120550,Quevedo,Quevedo,Los Ríos,preparacion,19529,
-2026-12-12,gran_escala,170150,Quito,Distrito Metropolitano de Quito,Pichincha,reactiva; preparacion,206053,
-2026-12-12,gran_escala,230150,Santo Domingo de los Colorados,Santo Domingo,Santo Domingo de los Tsáchilas,reactiva; preparacion,74558,
-2026-12-12,gran_escala,240150,Santa Elena,Santa Elena,Santa Elena,preparacion,21244,
-2026-12-14,candidata,010157,Molleturo,Cuenca,Azuay,reactiva; preparacion,1692,010157_molleturo
-2026-12-14,candidata,011551,El Carmen de Pijili,Camilo Ponce Enríquez,Azuay,preparacion,1115,011551_el_carmen_de_pijili
-2026-12-14,candidata,020150,Guaranda,Guaranda,Bolívar,preparacion,8303,020150_guaranda
-2026-12-14,candidata,020450,Echeandía,Echeandía,Bolívar,reactiva; preparacion,3563,020450_echeandia
-2026-12-14,candidata,020650,Caluma,Caluma,Bolívar,reactiva; preparacion,2129,020650_caluma
-2026-12-14,candidata,020750,Las Naves,Las Naves,Bolívar,preparacion,1181,020750_las_naves
-2026-12-14,candidata,061050,Cumandá,Cumandá,Chimborazo,reactiva,1030,061050_cumanda
-2026-12-14,candidata,070950,Pasaje,Pasaje,El Oro,reactiva; preparacion,13643,070950_pasaje
-2026-12-14,candidata,080450,Rosa Zárate,Quinindé,Esmeraldas,preparacion,7532,080450_rosa_zarate
-2026-12-14,candidata,090350,Balao,Balao,Guayas,preparacion,2791,090350_balao
-2026-12-14,candidata,090550,Colimes,Colimes,Guayas,reactiva; preparacion,3441,090550_colimes
-2026-12-14,candidata,091350,Palestina,Palestina,Guayas,preparacion,4290,091350_palestina
-2026-12-14,candidata,091450,Pedro Carbo,Pedro Carbo,Guayas,reactiva; preparacion,6975,091450_pedro_carbo
-2026-12-14,candidata,091850,Santa Lucía,Santa Lucía,Guayas,preparacion,5148,091850_santa_lucia
-2026-12-14,candidata,091950,El Salitre,Salitre,Guayas,preparacion,5889,091950_el_salitre
-2026-12-14,candidata,100250,Atuntaqui,Antonio Ante,Imbabura,reactiva,5594,100250_atuntaqui
-2026-12-14,candidata,111050,Alamor,Puyango,Loja,reactiva,2326,111050_alamor
-2026-12-14,candidata,111450,Pindal,Pindal,Loja,reactiva,1406,111450_pindal
-2026-12-14,candidata,120153,Febres Cordero,Babahoyo,Los Ríos,reactiva; preparacion,1949,120153_febres_cordero
-2026-12-14,candidata,120154,Pimocha,Babahoyo,Los Ríos,reactiva; preparacion,2583,120154_pimocha
-2026-12-14,candidata,120250,Baba,Baba,Los Ríos,preparacion,3631,120250_baba
-2026-12-14,candidata,120350,Montalvo,Montalvo,Los Ríos,reactiva; preparacion,3904,120350_montalvo
-2026-12-14,candidata,120650,Catarama,Urdaneta,Los Ríos,reactiva; preparacion,956,120650_catarama
-2026-12-14,candidata,120651,Ricaurte,Urdaneta,Los Ríos,reactiva; preparacion,2861,120651_ricaurte
-2026-12-14,candidata,120752,Zapotal,Ventanas,Los Ríos,preparacion,1312,120752_zapotal
-2026-12-14,candidata,120850,Vinces,Vinces,Los Ríos,preparacion,8246,120850_vinces
-2026-12-14,candidata,121250,Mocache,Mocache,Los Ríos,reactiva,1862,121250_mocache
-2026-12-14,candidata,131950,Puerto López,Puerto López,Manabí,reactiva,3323,131950_puerto_lopez
-2026-12-14,candidata,131952,Salango,Puerto López,Manabí,reactiva; preparacion,1633,131952_salango
-2026-12-14,candidata,170950,Puerto Quito,Puerto Quito,Pichincha,preparacion,3212,170950_puerto_quito
-2026-12-14,candidata,200351,Bella Vista,Santa Cruz,Galápagos,preparacion,1370,200351_bella_vista
-2026-12-14,candidata,240152,Colonche,Santa Elena,Santa Elena,reactiva; preparacion,7152,240152_colonche
-2026-12-14,candidata,240153,Chanduy,Santa Elena,Santa Elena,preparacion,3032,240153_chanduy
-2026-12-14,candidata,240154,Manglaralto,Santa Elena,Santa Elena,reactiva; preparacion,8636,240154_manglaralto
-2026-12-14,gran_escala,070150,Machala,Machala,El Oro,reactiva; preparacion,29061,
-2026-12-14,gran_escala,090150,Guayaquil,Guayaquil,Guayas,reactiva; preparacion,294850,
-2026-12-14,gran_escala,090650,Daule,Daule,Guayas,preparacion,19444,
-2026-12-14,gran_escala,091050,Milagro,Milagro,Guayas,reactiva; preparacion,36664,
-2026-12-14,gran_escala,120550,Quevedo,Quevedo,Los Ríos,preparacion,26618,
-2026-12-14,gran_escala,170150,Quito,Distrito Metropolitano de Quito,Pichincha,reactiva; preparacion,206053,
-2026-12-14,gran_escala,230150,Santo Domingo de los Colorados,Santo Domingo,Santo Domingo de los Tsáchilas,reactiva; preparacion,74558,
-2026-12-14,gran_escala,240150,Santa Elena,Santa Elena,Santa Elena,preparacion,21582,
+2026-12-11,candidata,010157,Molleturo,Cuenca,Azuay,recientes,316,010157_molleturo
+2026-12-11,candidata,011551,El Carmen de Pijili,Camilo Ponce Enríquez,Azuay,recurrentes,1115,011551_el_carmen_de_pijili
+2026-12-11,candidata,020150,Guaranda,Guaranda,Bolívar,recurrentes,8303,020150_guaranda
+2026-12-11,candidata,020251,San José del Tambo,Chillanes,Bolívar,recientes,691,020251_san_jose_del_tambo
+2026-12-11,candidata,020450,Echeandía,Echeandía,Bolívar,recientes; recurrentes,3563,020450_echeandia
+2026-12-11,candidata,020551,Balsapamba,San Miguel,Bolívar,recientes,428,020551_balsapamba
+2026-12-11,candidata,020650,Caluma,Caluma,Bolívar,recientes; recurrentes,2129,020650_caluma
+2026-12-11,candidata,020750,Las Naves,Las Naves,Bolívar,recientes; recurrentes,1181,020750_las_naves
+2026-12-11,candidata,040251,García Moreno,Bolívar,Carchi,recientes,400,040251_garcia_moreno
+2026-12-11,candidata,050250,La Maná,La Maná,Cotopaxi,recientes,6247,050250_la_mana
+2026-12-11,candidata,060160,San Juan,Riobamba,Chimborazo,recientes,2016,060160_san_juan
+2026-12-11,candidata,061050,Cumandá,Cumandá,Chimborazo,recientes,1078,061050_cumanda
+2026-12-11,candidata,070950,Pasaje,Pasaje,El Oro,recientes; recurrentes,13643,070950_pasaje
+2026-12-11,candidata,080450,Rosa Zárate,Quinindé,Esmeraldas,recurrentes,7532,080450_rosa_zarate
+2026-12-11,candidata,080453,Malimpia,Quinindé,Esmeraldas,recurrentes,964,080453_malimpia
+2026-12-11,candidata,090350,Balao,Balao,Guayas,recurrentes,2791,090350_balao
+2026-12-11,candidata,091350,Palestina,Palestina,Guayas,recurrentes,4290,091350_palestina
+2026-12-11,candidata,091450,Pedro Carbo,Pedro Carbo,Guayas,recientes; recurrentes,6830,091450_pedro_carbo
+2026-12-11,candidata,111050,Alamor,Puyango,Loja,recientes,2346,111050_alamor
+2026-12-11,candidata,111450,Pindal,Pindal,Loja,recientes,1406,111450_pindal
+2026-12-11,candidata,120153,Febres Cordero,Babahoyo,Los Ríos,recientes; recurrentes,1949,120153_febres_cordero
+2026-12-11,candidata,120154,Pimocha,Babahoyo,Los Ríos,recientes; recurrentes,2583,120154_pimocha
+2026-12-11,candidata,120250,Baba,Baba,Los Ríos,recurrentes,3631,120250_baba
+2026-12-11,candidata,120350,Montalvo,Montalvo,Los Ríos,recientes; recurrentes,3885,120350_montalvo
+2026-12-11,candidata,120650,Catarama,Urdaneta,Los Ríos,recientes; recurrentes,888,120650_catarama
+2026-12-11,candidata,120651,Ricaurte,Urdaneta,Los Ríos,recientes; recurrentes,2860,120651_ricaurte
+2026-12-11,candidata,120752,Zapotal,Ventanas,Los Ríos,recurrentes,1283,120752_zapotal
+2026-12-11,candidata,120850,Vinces,Vinces,Los Ríos,recurrentes,7835,120850_vinces
+2026-12-11,candidata,121250,Mocache,Mocache,Los Ríos,recientes; recurrentes,4204,121250_mocache
+2026-12-11,candidata,121350,Quinsaloma,Quinsaloma,Los Ríos,recientes,381,121350_quinsaloma
+2026-12-11,candidata,131952,Salango,Puerto López,Manabí,recurrentes,1633,131952_salango
+2026-12-11,candidata,170950,Puerto Quito,Puerto Quito,Pichincha,recurrentes,3085,170950_puerto_quito
+2026-12-11,candidata,200351,Bella Vista,Santa Cruz,Galápagos,recurrentes,1370,200351_bella_vista
+2026-12-11,candidata,240152,Colonche,Santa Elena,Santa Elena,recientes; recurrentes,7152,240152_colonche
+2026-12-11,candidata,240154,Manglaralto,Santa Elena,Santa Elena,recientes; recurrentes,7912,240154_manglaralto
+2026-12-11,gran_escala,070150,Machala,Machala,El Oro,recientes; recurrentes,28386,
+2026-12-11,gran_escala,090150,Guayaquil,Guayaquil,Guayas,recientes; recurrentes,293800,
+2026-12-11,gran_escala,090650,Daule,Daule,Guayas,recurrentes,19444,
+2026-12-11,gran_escala,091050,Milagro,Milagro,Guayas,recientes; recurrentes,36664,
+2026-12-11,gran_escala,120550,Quevedo,Quevedo,Los Ríos,recurrentes,19529,
+2026-12-11,gran_escala,170150,Quito,Distrito Metropolitano de Quito,Pichincha,recientes; recurrentes,205374,
+2026-12-11,gran_escala,230150,Santo Domingo de los Colorados,Santo Domingo,Santo Domingo de los Tsáchilas,recientes; recurrentes,73645,
+2026-12-11,gran_escala,240150,Santa Elena,Santa Elena,Santa Elena,recurrentes,21244,
+2026-12-12,candidata,010157,Molleturo,Cuenca,Azuay,recientes; recurrentes,1692,010157_molleturo
+2026-12-12,candidata,011551,El Carmen de Pijili,Camilo Ponce Enríquez,Azuay,recurrentes,1115,011551_el_carmen_de_pijili
+2026-12-12,candidata,020150,Guaranda,Guaranda,Bolívar,recurrentes,8303,020150_guaranda
+2026-12-12,candidata,020251,San José del Tambo,Chillanes,Bolívar,recientes,691,020251_san_jose_del_tambo
+2026-12-12,candidata,020450,Echeandía,Echeandía,Bolívar,recientes; recurrentes,3563,020450_echeandia
+2026-12-12,candidata,020551,Balsapamba,San Miguel,Bolívar,recientes,428,020551_balsapamba
+2026-12-12,candidata,020650,Caluma,Caluma,Bolívar,recientes; recurrentes,2129,020650_caluma
+2026-12-12,candidata,020750,Las Naves,Las Naves,Bolívar,recientes; recurrentes,1181,020750_las_naves
+2026-12-12,candidata,050250,La Maná,La Maná,Cotopaxi,recientes,6247,050250_la_mana
+2026-12-12,candidata,060160,San Juan,Riobamba,Chimborazo,recientes,2016,060160_san_juan
+2026-12-12,candidata,061050,Cumandá,Cumandá,Chimborazo,recientes,1079,061050_cumanda
+2026-12-12,candidata,070950,Pasaje,Pasaje,El Oro,recientes; recurrentes,13643,070950_pasaje
+2026-12-12,candidata,080450,Rosa Zárate,Quinindé,Esmeraldas,recurrentes,7532,080450_rosa_zarate
+2026-12-12,candidata,080453,Malimpia,Quinindé,Esmeraldas,recurrentes,964,080453_malimpia
+2026-12-12,candidata,090350,Balao,Balao,Guayas,recurrentes,2791,090350_balao
+2026-12-12,candidata,091350,Palestina,Palestina,Guayas,recurrentes,4290,091350_palestina
+2026-12-12,candidata,091450,Pedro Carbo,Pedro Carbo,Guayas,recientes; recurrentes,6830,091450_pedro_carbo
+2026-12-12,candidata,091850,Santa Lucía,Santa Lucía,Guayas,recurrentes,5047,091850_santa_lucia
+2026-12-12,candidata,111050,Alamor,Puyango,Loja,recientes,2346,111050_alamor
+2026-12-12,candidata,111450,Pindal,Pindal,Loja,recientes,1406,111450_pindal
+2026-12-12,candidata,120153,Febres Cordero,Babahoyo,Los Ríos,recientes; recurrentes,1949,120153_febres_cordero
+2026-12-12,candidata,120154,Pimocha,Babahoyo,Los Ríos,recientes; recurrentes,2583,120154_pimocha
+2026-12-12,candidata,120250,Baba,Baba,Los Ríos,recurrentes,3631,120250_baba
+2026-12-12,candidata,120350,Montalvo,Montalvo,Los Ríos,recientes; recurrentes,3885,120350_montalvo
+2026-12-12,candidata,120650,Catarama,Urdaneta,Los Ríos,recientes; recurrentes,888,120650_catarama
+2026-12-12,candidata,120651,Ricaurte,Urdaneta,Los Ríos,recientes; recurrentes,2860,120651_ricaurte
+2026-12-12,candidata,120752,Zapotal,Ventanas,Los Ríos,recurrentes,1312,120752_zapotal
+2026-12-12,candidata,120850,Vinces,Vinces,Los Ríos,recurrentes,7850,120850_vinces
+2026-12-12,candidata,121250,Mocache,Mocache,Los Ríos,recientes,4047,121250_mocache
+2026-12-12,candidata,121350,Quinsaloma,Quinsaloma,Los Ríos,recientes,381,121350_quinsaloma
+2026-12-12,candidata,131952,Salango,Puerto López,Manabí,recientes; recurrentes,1633,131952_salango
+2026-12-12,candidata,170950,Puerto Quito,Puerto Quito,Pichincha,recurrentes,3212,170950_puerto_quito
+2026-12-12,candidata,200351,Bella Vista,Santa Cruz,Galápagos,recurrentes,1370,200351_bella_vista
+2026-12-12,candidata,240152,Colonche,Santa Elena,Santa Elena,recientes; recurrentes,7152,240152_colonche
+2026-12-12,candidata,240154,Manglaralto,Santa Elena,Santa Elena,recientes; recurrentes,7912,240154_manglaralto
+2026-12-12,gran_escala,070150,Machala,Machala,El Oro,recientes; recurrentes,29061,
+2026-12-12,gran_escala,090150,Guayaquil,Guayaquil,Guayas,recientes; recurrentes,294850,
+2026-12-12,gran_escala,090650,Daule,Daule,Guayas,recurrentes,19444,
+2026-12-12,gran_escala,091050,Milagro,Milagro,Guayas,recientes; recurrentes,36664,
+2026-12-12,gran_escala,120550,Quevedo,Quevedo,Los Ríos,recurrentes,19529,
+2026-12-12,gran_escala,170150,Quito,Distrito Metropolitano de Quito,Pichincha,recientes; recurrentes,206053,
+2026-12-12,gran_escala,230150,Santo Domingo de los Colorados,Santo Domingo,Santo Domingo de los Tsáchilas,recientes; recurrentes,74558,
+2026-12-12,gran_escala,240150,Santa Elena,Santa Elena,Santa Elena,recurrentes,21244,
+2026-12-14,candidata,010157,Molleturo,Cuenca,Azuay,recientes; recurrentes,1692,010157_molleturo
+2026-12-14,candidata,011551,El Carmen de Pijili,Camilo Ponce Enríquez,Azuay,recurrentes,1115,011551_el_carmen_de_pijili
+2026-12-14,candidata,020150,Guaranda,Guaranda,Bolívar,recurrentes,8303,020150_guaranda
+2026-12-14,candidata,020450,Echeandía,Echeandía,Bolívar,recientes; recurrentes,3563,020450_echeandia
+2026-12-14,candidata,020650,Caluma,Caluma,Bolívar,recientes; recurrentes,2129,020650_caluma
+2026-12-14,candidata,020750,Las Naves,Las Naves,Bolívar,recurrentes,1181,020750_las_naves
+2026-12-14,candidata,061050,Cumandá,Cumandá,Chimborazo,recientes,1030,061050_cumanda
+2026-12-14,candidata,070950,Pasaje,Pasaje,El Oro,recientes; recurrentes,13643,070950_pasaje
+2026-12-14,candidata,080450,Rosa Zárate,Quinindé,Esmeraldas,recurrentes,7532,080450_rosa_zarate
+2026-12-14,candidata,090350,Balao,Balao,Guayas,recurrentes,2791,090350_balao
+2026-12-14,candidata,090550,Colimes,Colimes,Guayas,recientes; recurrentes,3441,090550_colimes
+2026-12-14,candidata,091350,Palestina,Palestina,Guayas,recurrentes,4290,091350_palestina
+2026-12-14,candidata,091450,Pedro Carbo,Pedro Carbo,Guayas,recientes; recurrentes,6975,091450_pedro_carbo
+2026-12-14,candidata,091850,Santa Lucía,Santa Lucía,Guayas,recurrentes,5148,091850_santa_lucia
+2026-12-14,candidata,091950,El Salitre,Salitre,Guayas,recurrentes,5889,091950_el_salitre
+2026-12-14,candidata,100250,Atuntaqui,Antonio Ante,Imbabura,recientes,5594,100250_atuntaqui
+2026-12-14,candidata,111050,Alamor,Puyango,Loja,recientes,2326,111050_alamor
+2026-12-14,candidata,111450,Pindal,Pindal,Loja,recientes,1406,111450_pindal
+2026-12-14,candidata,120153,Febres Cordero,Babahoyo,Los Ríos,recientes; recurrentes,1949,120153_febres_cordero
+2026-12-14,candidata,120154,Pimocha,Babahoyo,Los Ríos,recientes; recurrentes,2583,120154_pimocha
+2026-12-14,candidata,120250,Baba,Baba,Los Ríos,recurrentes,3631,120250_baba
+2026-12-14,candidata,120350,Montalvo,Montalvo,Los Ríos,recientes; recurrentes,3904,120350_montalvo
+2026-12-14,candidata,120650,Catarama,Urdaneta,Los Ríos,recientes; recurrentes,956,120650_catarama
+2026-12-14,candidata,120651,Ricaurte,Urdaneta,Los Ríos,recientes; recurrentes,2861,120651_ricaurte
+2026-12-14,candidata,120752,Zapotal,Ventanas,Los Ríos,recurrentes,1312,120752_zapotal
+2026-12-14,candidata,120850,Vinces,Vinces,Los Ríos,recurrentes,8246,120850_vinces
+2026-12-14,candidata,121250,Mocache,Mocache,Los Ríos,recientes,1862,121250_mocache
+2026-12-14,candidata,131950,Puerto López,Puerto López,Manabí,recientes,3323,131950_puerto_lopez
+2026-12-14,candidata,131952,Salango,Puerto López,Manabí,recientes; recurrentes,1633,131952_salango
+2026-12-14,candidata,170950,Puerto Quito,Puerto Quito,Pichincha,recurrentes,3212,170950_puerto_quito
+2026-12-14,candidata,200351,Bella Vista,Santa Cruz,Galápagos,recurrentes,1370,200351_bella_vista
+2026-12-14,candidata,240152,Colonche,Santa Elena,Santa Elena,recientes; recurrentes,7152,240152_colonche
+2026-12-14,candidata,240153,Chanduy,Santa Elena,Santa Elena,recurrentes,3032,240153_chanduy
+2026-12-14,candidata,240154,Manglaralto,Santa Elena,Santa Elena,recientes; recurrentes,8636,240154_manglaralto
+2026-12-14,gran_escala,070150,Machala,Machala,El Oro,recientes; recurrentes,29061,
+2026-12-14,gran_escala,090150,Guayaquil,Guayaquil,Guayas,recientes; recurrentes,294850,
+2026-12-14,gran_escala,090650,Daule,Daule,Guayas,recurrentes,19444,
+2026-12-14,gran_escala,091050,Milagro,Milagro,Guayas,recientes; recurrentes,36664,
+2026-12-14,gran_escala,120550,Quevedo,Quevedo,Los Ríos,recurrentes,26618,
+2026-12-14,gran_escala,170150,Quito,Distrito Metropolitano de Quito,Pichincha,recientes; recurrentes,206053,
+2026-12-14,gran_escala,230150,Santo Domingo de los Colorados,Santo Domingo,Santo Domingo de los Tsáchilas,recientes; recurrentes,74558,
+2026-12-14,gran_escala,240150,Santa Elena,Santa Elena,Santa Elena,recurrentes,21582,
+2026-12-15,candidata,010157,Molleturo,Cuenca,Azuay,recientes; recurrentes,1692,010157_molleturo
+2026-12-15,candidata,011551,El Carmen de Pijili,Camilo Ponce Enríquez,Azuay,recurrentes,1115,011551_el_carmen_de_pijili
+2026-12-15,candidata,020150,Guaranda,Guaranda,Bolívar,recurrentes,8303,020150_guaranda
+2026-12-15,candidata,020450,Echeandía,Echeandía,Bolívar,recientes; recurrentes,3623,020450_echeandia
+2026-12-15,candidata,020650,Caluma,Caluma,Bolívar,recientes; recurrentes,2129,020650_caluma
+2026-12-15,candidata,020750,Las Naves,Las Naves,Bolívar,recurrentes,1181,020750_las_naves
+2026-12-15,candidata,061050,Cumandá,Cumandá,Chimborazo,recientes,1030,061050_cumanda
+2026-12-15,candidata,070950,Pasaje,Pasaje,El Oro,recientes; recurrentes,13643,070950_pasaje
+2026-12-15,candidata,080450,Rosa Zárate,Quinindé,Esmeraldas,recurrentes,7532,080450_rosa_zarate
+2026-12-15,candidata,090350,Balao,Balao,Guayas,recurrentes,2791,090350_balao
+2026-12-15,candidata,090550,Colimes,Colimes,Guayas,recientes; recurrentes,3496,090550_colimes
+2026-12-15,candidata,091350,Palestina,Palestina,Guayas,recientes; recurrentes,4290,091350_palestina
+2026-12-15,candidata,091450,Pedro Carbo,Pedro Carbo,Guayas,recientes; recurrentes,6975,091450_pedro_carbo
+2026-12-15,candidata,091850,Santa Lucía,Santa Lucía,Guayas,recurrentes,5231,091850_santa_lucia
+2026-12-15,candidata,091950,El Salitre,Salitre,Guayas,recientes; recurrentes,5889,091950_el_salitre
+2026-12-15,candidata,100250,Atuntaqui,Antonio Ante,Imbabura,recientes,5594,100250_atuntaqui
+2026-12-15,candidata,110455,Pózul,Celica,Loja,recientes,887,110455_pozul
+2026-12-15,candidata,111050,Alamor,Puyango,Loja,recientes,1249,111050_alamor
+2026-12-15,candidata,111450,Pindal,Pindal,Loja,recientes,1406,111450_pindal
+2026-12-15,candidata,120153,Febres Cordero,Babahoyo,Los Ríos,recientes; recurrentes,1950,120153_febres_cordero
+2026-12-15,candidata,120154,Pimocha,Babahoyo,Los Ríos,recientes; recurrentes,2583,120154_pimocha
+2026-12-15,candidata,120250,Baba,Baba,Los Ríos,recurrentes,3631,120250_baba
+2026-12-15,candidata,120350,Montalvo,Montalvo,Los Ríos,recurrentes,3906,120350_montalvo
+2026-12-15,candidata,120650,Catarama,Urdaneta,Los Ríos,recientes; recurrentes,956,120650_catarama
+2026-12-15,candidata,120651,Ricaurte,Urdaneta,Los Ríos,recientes; recurrentes,2861,120651_ricaurte
+2026-12-15,candidata,120752,Zapotal,Ventanas,Los Ríos,recurrentes,1312,120752_zapotal
+2026-12-15,candidata,120850,Vinces,Vinces,Los Ríos,recurrentes,8246,120850_vinces
+2026-12-15,candidata,120950,Palenque,Palenque,Los Ríos,recientes,574,120950_palenque
+2026-12-15,candidata,121250,Mocache,Mocache,Los Ríos,recientes,1862,121250_mocache
+2026-12-15,candidata,131950,Puerto López,Puerto López,Manabí,recientes,3323,131950_puerto_lopez
+2026-12-15,candidata,131952,Salango,Puerto López,Manabí,recientes; recurrentes,1633,131952_salango
+2026-12-15,candidata,170950,Puerto Quito,Puerto Quito,Pichincha,recurrentes,3212,170950_puerto_quito
+2026-12-15,candidata,200351,Bella Vista,Santa Cruz,Galápagos,recurrentes,1370,200351_bella_vista
+2026-12-15,candidata,240152,Colonche,Santa Elena,Santa Elena,recientes; recurrentes,7152,240152_colonche
+2026-12-15,candidata,240153,Chanduy,Santa Elena,Santa Elena,recurrentes,3032,240153_chanduy
+2026-12-15,candidata,240154,Manglaralto,Santa Elena,Santa Elena,recientes; recurrentes,8636,240154_manglaralto
+2026-12-15,gran_escala,070150,Machala,Machala,El Oro,recientes; recurrentes,29061,
+2026-12-15,gran_escala,090150,Guayaquil,Guayaquil,Guayas,recientes; recurrentes,294857,
+2026-12-15,gran_escala,090650,Daule,Daule,Guayas,recurrentes,19444,
+2026-12-15,gran_escala,091050,Milagro,Milagro,Guayas,recientes; recurrentes,36664,
+2026-12-15,gran_escala,120550,Quevedo,Quevedo,Los Ríos,recurrentes,26618,
+2026-12-15,gran_escala,170150,Quito,Distrito Metropolitano de Quito,Pichincha,recientes; recurrentes,206053,
+2026-12-15,gran_escala,230150,Santo Domingo de los Colorados,Santo Domingo,Santo Domingo de los Tsáchilas,recientes; recurrentes,74558,
+2026-12-15,gran_escala,240150,Santa Elena,Santa Elena,Santa Elena,recurrentes,22604,
+2026-12-21,candidata,010157,Molleturo,Cuenca,Azuay,recientes,397,010157_molleturo
+2026-12-21,candidata,011550,Camilo Ponce Enríquez,Camilo Ponce Enríquez,Azuay,recientes,1214,011550_camilo_ponce_enriquez
+2026-12-21,candidata,020150,Guaranda,Guaranda,Bolívar,recurrentes,8363,020150_guaranda
+2026-12-21,candidata,020450,Echeandía,Echeandía,Bolívar,recientes; recurrentes,3623,020450_echeandia
+2026-12-21,candidata,020551,Balsapamba,San Miguel,Bolívar,recientes; recurrentes,1227,020551_balsapamba
+2026-12-21,candidata,020650,Caluma,Caluma,Bolívar,recientes; recurrentes,2129,020650_caluma
+2026-12-21,candidata,020750,Las Naves,Las Naves,Bolívar,recurrentes,1180,020750_las_naves
+2026-12-21,candidata,070150,Machala,Machala,El Oro,recientes,10307,070150_machala
+2026-12-21,candidata,070950,Pasaje,Pasaje,El Oro,recurrentes,13643,070950_pasaje
+2026-12-21,candidata,080357,San Gregorio,Muisne,Esmeraldas,recurrentes,556,080357_san_gregorio
+2026-12-21,candidata,080450,Rosa Zárate,Quinindé,Esmeraldas,recientes; recurrentes,7740,080450_rosa_zarate
+2026-12-21,candidata,090158,Tenguel,Guayaquil,Guayas,recurrentes,2068,090158_tenguel
+2026-12-21,candidata,090350,Balao,Balao,Guayas,recurrentes,2791,090350_balao
+2026-12-21,candidata,090550,Colimes,Colimes,Guayas,recurrentes,3501,090550_colimes
+2026-12-21,candidata,091350,Palestina,Palestina,Guayas,recurrentes,4290,091350_palestina
+2026-12-21,candidata,091450,Pedro Carbo,Pedro Carbo,Guayas,recientes; recurrentes,7155,091450_pedro_carbo
+2026-12-21,candidata,091850,Santa Lucía,Santa Lucía,Guayas,recurrentes,5724,091850_santa_lucia
+2026-12-21,candidata,091950,El Salitre,Salitre,Guayas,recurrentes,5889,091950_el_salitre
+2026-12-21,candidata,120153,Febres Cordero,Babahoyo,Los Ríos,recurrentes,1950,120153_febres_cordero
+2026-12-21,candidata,120154,Pimocha,Babahoyo,Los Ríos,recurrentes,2583,120154_pimocha
+2026-12-21,candidata,120250,Baba,Baba,Los Ríos,recurrentes,3631,120250_baba
+2026-12-21,candidata,120350,Montalvo,Montalvo,Los Ríos,recientes; recurrentes,4204,120350_montalvo
+2026-12-21,candidata,120550,Quevedo,Quevedo,Los Ríos,recientes,13878,120550_quevedo
+2026-12-21,candidata,120650,Catarama,Urdaneta,Los Ríos,recientes; recurrentes,956,120650_catarama
+2026-12-21,candidata,120651,Ricaurte,Urdaneta,Los Ríos,recientes; recurrentes,2861,120651_ricaurte
+2026-12-21,candidata,120752,Zapotal,Ventanas,Los Ríos,recurrentes,1312,120752_zapotal
+2026-12-21,candidata,120850,Vinces,Vinces,Los Ríos,recurrentes,8372,120850_vinces
+2026-12-21,candidata,120950,Palenque,Palenque,Los Ríos,recientes,574,120950_palenque
+2026-12-21,candidata,121350,Quinsaloma,Quinsaloma,Los Ríos,recurrentes,2364,121350_quinsaloma
+2026-12-21,candidata,130250,Calceta,Bolívar,Manabí,recientes,4574,130250_calceta
+2026-12-21,candidata,131950,Puerto López,Puerto López,Manabí,recientes,3323,131950_puerto_lopez
+2026-12-21,candidata,131952,Salango,Puerto López,Manabí,recientes; recurrentes,1633,131952_salango
+2026-12-21,candidata,170950,Puerto Quito,Puerto Quito,Pichincha,recientes; recurrentes,3309,170950_puerto_quito
+2026-12-21,candidata,200351,Bella Vista,Santa Cruz,Galápagos,recurrentes,1370,200351_bella_vista
+2026-12-21,candidata,240152,Colonche,Santa Elena,Santa Elena,recientes; recurrentes,7983,240152_colonche
+2026-12-21,candidata,240153,Chanduy,Santa Elena,Santa Elena,recientes; recurrentes,3340,240153_chanduy
+2026-12-21,candidata,240154,Manglaralto,Santa Elena,Santa Elena,recientes; recurrentes,10179,240154_manglaralto
+2026-12-21,candidata,240155,Simón Bolívar,Santa Elena,Santa Elena,recurrentes,992,240155_simon_bolivar
+2026-12-21,candidata,240350,Salinas,Salinas,Santa Elena,recientes; recurrentes,13728,240350_salinas
+2026-12-21,candidata,240351,Anconcito,Salinas,Santa Elena,recientes,4188,240351_anconcito
+2026-12-21,candidata,240352,José Luis Tamayo,Salinas,Santa Elena,recientes,5592,240352_jose_luis_tamayo
+2026-12-21,gran_escala,070150,Machala,Machala,El Oro,recurrentes,29062,
+2026-12-21,gran_escala,090150,Guayaquil,Guayaquil,Guayas,recurrentes,303277,
+2026-12-21,gran_escala,090650,Daule,Daule,Guayas,recurrentes,20273,
+2026-12-21,gran_escala,091050,Milagro,Milagro,Guayas,recurrentes,36825,
+2026-12-21,gran_escala,120550,Quevedo,Quevedo,Los Ríos,recurrentes,28564,
+2026-12-21,gran_escala,170150,Quito,Distrito Metropolitano de Quito,Pichincha,recurrentes,206046,
+2026-12-21,gran_escala,230150,Santo Domingo de los Colorados,Santo Domingo,Santo Domingo de los Tsáchilas,recientes; recurrentes,75315,
+2026-12-21,gran_escala,240150,Santa Elena,Santa Elena,Santa Elena,recientes; recurrentes,24145,
+2026-12-21,gran_escala,240250,La Libertad,La Libertad,Santa Elena,recientes; recurrentes,29561,

@@ -1,37 +1,37 @@
 # Puerto Quito (Puerto Quito, Pichincha)
 
-**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-14 · lista de preparación: puesto 22 de 28 · código DPA 170950
+**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-21 · recientes: puesto 13 de 23 · recurrentes: puesto 14 de 32 · código DPA 170950
 
 ![Mapa del área propuesta](mapa.svg)
 
 ## Por qué
 
-- **Temporada (desde 2026-09-01):** 14 eventos en 9 semanas distintas (SNGR: 14, prensa: 0); el último, el 2026-12-11.
+- **Temporada (desde 2026-09-01):** 17 eventos en 10 semanas distintas (SNGR: 17, prensa: 0); el último, el 2026-12-18.
 - **Últimos 21 días:** 4 eventos.
-- **Tipos:** Deslizamiento (6), Inundación (5), Lluvias intensas (2), Hundimiento (1).
-- **Afectación reportada en la temporada:** 126 personas afectadas o damnificadas, 32 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
-- **El Niño:** 14 de 14 eventos de la SNGR cumplen su criterio de El Niño.
+- **Tipos:** Inundación (7), Deslizamiento (7), Lluvias intensas (2), Hundimiento (1).
+- **Afectación reportada en la temporada:** 189 personas afectadas o damnificadas, 50 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
+- **El Niño:** 17 de 17 eventos de la SNGR cumplen su criterio de El Niño.
 
 ## Qué falta en OSM
 
-Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) y OSM del 2026-12-14.
+Medido dentro del área propuesta y de la prioritaria, con edificaciones de Overture (2026-12-16.0) y OSM del 2026-12-20.
 
-| | Área propuesta |
-|---|---:|
-| Superficie | 27,4 km² |
-| Edificaciones (Overture) | 3 229 |
-| Ya en OSM | 17 (0 %) |
-| **Por mapear** | **3 212** |
-| Sin vía de OSM a menos de 100 m | 192 (6 %) |
-| Vías y caminos en OSM | 74,4 km + 3,0 km |
-| Ríos, esteros y canales en OSM | 21,6 km |
-| Escuelas · salud · puentes en OSM | 4 · 4 · 4 |
+| | Área propuesta | Área prioritaria (eventos recientes) |
+|---|---:|---:|
+| Superficie | 30,8 km² | 8,3 km² |
+| Edificaciones (Overture) | 3 326 | 638 |
+| Ya en OSM | 17 (0 %) | 8 (1 %) |
+| **Por mapear** | **3 309** | **630** |
+| Sin vía de OSM a menos de 100 m | 220 (7 %) | 78 (12 %) |
+| Vías y caminos en OSM | 81,2 km + 3,0 km | 21,6 km + 0,0 km |
+| Ríos, esteros y canales en OSM | 24,5 km | 7,9 km |
+| Escuelas · salud · puentes en OSM | 4 · 4 · 5 | 0 · 0 · 1 |
 
 ## Propuesta
 
-- **Edificaciones:** unas 3 212 por mapear (`building=*`). Las huellas de Microsoft y Google sirven de guía o, con RapiD, según las normas de la comunidad; no se importan en bloque sin seguir la guía de importaciones de OSM.
+- **Edificaciones:** unas 3 309 por mapear (`building=*`). Las huellas de Microsoft y Google sirven de guía o, con RapiD, según las normas de la comunidad; no se importan en bloque sin seguir la guía de importaciones de OSM.
 - **Movimientos en masa:** hubo deslizamientos, hundimientos o derrumbes: conviene que las vías de acceso queden completas y conectadas.
-- **Archivos para el Tasking Manager:** [`area.geojson`](area.geojson), en WGS84.
+- **Archivos para el Tasking Manager:** [`area.geojson`](area.geojson) y [`area_prioritaria.geojson`](area_prioritaria.geojson) (para marcarla como prioritaria), en WGS84.
 - **Antes de crear el proyecto:** revisar la fecha y la nubosidad de las imágenes disponibles en el área y coordinar con quien mapee localmente.
 
 **Proyectos del Tasking Manager a menos de 10 km del área:**
@@ -40,11 +40,11 @@ Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) 
 
 ## Ortofotos del IGM
 
-Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-14): la cubre el 11 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
+Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-21): la cubre el 10 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
 
 | Toma | Capa | Resolución | Cubre del área | Servicio WMS |
 |---|---|---:|---:|---|
-| 2022-08-23 | `otf_iq180_20220823_palestina_20cm_25k` | 20 cm | 11 % | toma2022 |
+| 2022-08-23 | `otf_iq180_20220823_palestina_20cm_25k` | 20 cm | 10 % | toma2022 |
 
 - **JOSM y QGIS:** agregar el servicio WMS y elegir la capa por su nombre: `https://www.geoportaligm.gob.ec/orto/toma2022/wms`.
 - **iD:** *Configuración del fondo → Personalizado → Editar* y pegar la plantilla de la capa:
@@ -65,12 +65,12 @@ Son imágenes anteriores a los eventos de la temporada: sirven para edificacione
 
 | Fecha | Tipo | Lugar | Fuente |
 |---|---|---|---|
-| 2026-12-11 | Deslizamiento | Via hacia Piedra de Vapor | SNGR (NINO_3047) |
-| 2026-11-30 | Lluvias Intensas | Recinto Agrupación Los Ríos | SNGR (NINO_2595) |
-| 2026-11-30 | Hundimiento | Vía de acceso a la comunidad Santa Cecilia | SNGR (NINO_2564) |
-| 2026-11-25 | Deslizamiento | vía San Pedro de la Sucia - Tatalá | SNGR (NINO_2323) |
-| 2026-10-27 | Deslizamiento | Recinto El Silanche | SNGR (NINO_1086) |
-| 2026-10-25 | Inundación | Centro de Salud Tipo C | SNGR (NINO_949) |
+| 2026-12-18 | Inundación | Recinto El Cabuyal | SNGR (NINO_3338) |
+| 2026-12-18 | Deslizamiento | Km 142 de la vía Mitad del Mundo-Río Blanco | SNGR (NINO_3253) |
+| 2026-12-18 | Inundación | Rio Silanche varios | SNGR (NINO_3243) |
+| 2026-12-11 | Deslizamiento | Via hacia Piedra de Vapor | SNGR (NINO_3119) |
+| 2026-11-30 | Lluvias Intensas | Recinto Agrupación Los Ríos | SNGR (NINO_2637) |
+| 2026-11-30 | Hundimiento | Vía de acceso a la comunidad Santa Cecilia | SNGR (NINO_2605) |
 
 ---
 

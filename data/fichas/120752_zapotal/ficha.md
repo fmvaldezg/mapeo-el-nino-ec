@@ -1,20 +1,20 @@
 # Zapotal (Ventanas, Los Ríos)
 
-**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-14 · lista de preparación: puesto 11 de 28 · código DPA 120752
+**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-21 · recurrentes: puesto 18 de 32 · código DPA 120752
 
 ![Mapa del área propuesta](mapa.svg)
 
 ## Por qué
 
 - **Temporada (desde 2026-09-01):** 11 eventos en 7 semanas distintas (SNGR: 11, prensa: 1); el último, el 2026-12-11.
-- **Últimos 21 días:** 2 eventos.
+- **Últimos 21 días:** 1 eventos.
 - **Tipos:** Inundación (8), Deslizamiento (2), Erosión hídrica (1), Aluvión (1).
 - **Afectación reportada en la temporada:** 167 personas afectadas o damnificadas, 44 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
 - **El Niño:** 11 de 11 eventos de la SNGR cumplen su criterio de El Niño; 1 de 1 eventos de prensa mencionan El Niño.
 
 ## Qué falta en OSM
 
-Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) y OSM del 2026-12-14.
+Medido dentro del área propuesta, con edificaciones de Overture (2026-12-16.0) y OSM del 2026-12-20.
 
 | | Área propuesta |
 |---|---:|
@@ -41,7 +41,7 @@ Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) 
 
 ## Ortofotos del IGM
 
-Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-14): juntas, cubren el 54 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
+Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-21): juntas, cubren el 54 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
 
 | Toma | Capa | Resolución | Cubre del área | Servicio WMS |
 |---|---|---:|---:|---|
@@ -75,11 +75,11 @@ Son imágenes anteriores a los eventos de la temporada: sirven para edificacione
 
 | Fecha | Tipo | Lugar | Fuente |
 |---|---|---|---|
-| 2026-12-11 | Erosión Hídrica | RCTO. LA LORENA, RÍO CALABÍ | SNGR (NINO_3048) |
-| 2026-11-26 | Inundación | EL LECHUGAL | SNGR (NINO_2381) |
-| 2026-11-23 | Inundación | NUEVO ASENTAMIENTO | SNGR (NINO_2194) |
-| 2026-11-20 | Aluvión (Flujos) | RCTO. EL CARMEN ( CERCA DE GUABITO / VÍA PASAJE) | SNGR (NINO_2099) |
-| 2026-11-20 | Inundación | BARRANCO COLORADO, RÍO ONCEBI | SNGR (NINO_2054) |
+| 2026-12-11 | Erosión Hídrica | RCTO. LA LORENA, RÍO CALABÍ | SNGR (NINO_3120) |
+| 2026-11-26 | Inundación | EL LECHUGAL | SNGR (NINO_2418) |
+| 2026-11-23 | Inundación | NUEVO ASENTAMIENTO | SNGR (NINO_2227) |
+| 2026-11-20 | Aluvión (Flujos) | RCTO. EL CARMEN ( CERCA DE GUABITO / VÍA PASAJE) | SNGR (NINO_2132) |
+| 2026-11-20 | Inundación | BARRANCO COLORADO, RÍO ONCEBI | SNGR (NINO_2086) |
 
 Solo se listan los eventos de la SNGR. Los reportados por la prensa se cuentan en «Por qué», pero no se publican uno por uno.
 

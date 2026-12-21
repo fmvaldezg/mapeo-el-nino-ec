@@ -1,38 +1,38 @@
 # Pimocha (Babahoyo, Los Ríos)
 
-**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-14 · lista reactiva: puesto 2 de 20 · lista de preparación: puesto 1 de 28 · código DPA 120154
+**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-21 · recurrentes: puesto 1 de 32 · código DPA 120154
 
 ![Mapa del área propuesta](mapa.svg)
 
 ## Por qué
 
-- **Temporada (desde 2026-09-01):** 20 eventos en 8 semanas distintas (SNGR: 20, prensa: 3); el último, el 2026-12-05.
-- **Últimos 21 días:** 6 eventos.
-- **Tipos:** Inundación (18), Vendaval (5), Hundimiento (1).
-- **Afectación reportada en la temporada:** 11 460 personas afectadas o damnificadas, 651 viviendas afectadas o destruidas, 1 fallecido. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
-- **El Niño:** 20 de 20 eventos de la SNGR cumplen su criterio de El Niño; 2 de 3 eventos de prensa mencionan El Niño.
+- **Temporada (desde 2026-09-01):** 21 eventos en 9 semanas distintas (SNGR: 21, prensa: 3); el último, el 2026-12-19.
+- **Últimos 21 días:** 2 eventos.
+- **Tipos:** Inundación (19), Vendaval (5), Hundimiento (1).
+- **Afectación reportada en la temporada:** 13 939 personas afectadas o damnificadas, 661 viviendas afectadas o destruidas, 1 fallecido. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
+- **El Niño:** 21 de 21 eventos de la SNGR cumplen su criterio de El Niño; 2 de 3 eventos de prensa mencionan El Niño.
 
 ## Qué falta en OSM
 
-Medido dentro del área propuesta y de la prioritaria, con edificaciones de Overture (2026-11-18.0) y OSM del 2026-12-14.
+Medido dentro del área propuesta, con edificaciones de Overture (2026-12-16.0) y OSM del 2026-12-20.
 
-| | Área propuesta | Área prioritaria (eventos recientes) |
-|---|---:|---:|
-| Superficie | 37,6 km² | 14,2 km² |
-| Edificaciones (Overture) | 2 659 | 790 |
-| Ya en OSM | 76 (3 %) | 55 (7 %) |
-| **Por mapear** | **2 583** | **735** |
-| Sin vía de OSM a menos de 100 m | 342 (13 %) | 127 (16 %) |
-| Vías y caminos en OSM | 79,6 km + 3,8 km | 35,8 km + 2,0 km |
-| Ríos, esteros y canales en OSM | 33,0 km | 15,8 km |
-| Escuelas · salud · puentes en OSM | 0 · 0 · 15 | 0 · 0 · 9 |
+| | Área propuesta |
+|---|---:|
+| Superficie | 37,6 km² |
+| Edificaciones (Overture) | 2 659 |
+| Ya en OSM | 76 (3 %) |
+| **Por mapear** | **2 583** |
+| Sin vía de OSM a menos de 100 m | 342 (13 %) |
+| Vías y caminos en OSM | 80,3 km + 3,8 km |
+| Ríos, esteros y canales en OSM | 33,0 km |
+| Escuelas · salud · puentes en OSM | 0 · 0 · 15 |
 
 ## Propuesta
 
 - **Edificaciones:** unas 2 583 por mapear (`building=*`). Las huellas de Microsoft y Google sirven de guía o, con RapiD, según las normas de la comunidad; no se importan en bloque sin seguir la guía de importaciones de OSM.
 - **Vías:** 13 % de las edificaciones no tiene ninguna vía de OSM cerca: mapear calles y caminos de acceso (`highway=residential`, `unclassified`, `track`, `path`).
 - **Movimientos en masa:** hubo deslizamientos, hundimientos o derrumbes: conviene que las vías de acceso queden completas y conectadas.
-- **Archivos para el Tasking Manager:** [`area.geojson`](area.geojson) y [`area_prioritaria.geojson`](area_prioritaria.geojson) (para marcarla como prioritaria), en WGS84.
+- **Archivos para el Tasking Manager:** [`area.geojson`](area.geojson), en WGS84.
 - Se quitaron del área 0,1 km² ya cubiertos por proyectos recientes del Tasking Manager.
 - **Antes de crear el proyecto:** revisar la fecha y la nubosidad de las imágenes disponibles en el área y coordinar con quien mapee localmente.
 
@@ -45,7 +45,7 @@ Medido dentro del área propuesta y de la prioritaria, con edificaciones de Over
 
 ## Ortofotos del IGM
 
-Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-14): juntas, cubren el 100 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
+Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-21): juntas, cubren el 100 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
 
 | Toma | Capa | Resolución | Cubre del área | Servicio WMS |
 |---|---|---:|---:|---|
@@ -86,11 +86,11 @@ Son imágenes anteriores a los eventos de la temporada: sirven para edificacione
 
 | Fecha | Tipo | Lugar | Fuente |
 |---|---|---|---|
-| 2026-12-05 | Vendaval | RCTO. LA QUINTANA | SNGR (NINO_2860) |
-| 2026-11-30 | Inundación | RCTO. LAS CONCHAS, EL AROMO, RÍO BABAHOYO | SNGR (NINO_2603) |
-| 2026-11-30 | Hundimiento | LA CHORRERA VIA E-25, FLOR DE RÍO, SAN FERNANDO, MARUJITA | SNGR (NINO_2566) |
-| 2026-11-28 | Inundación | RCTO. SAN FERNANDO, COLORADO DEL RIO, LAS MARGARITAS.  RÍO BABAHOYO | SNGR (NINO_2547) |
-| 2026-11-24 | Inundación | LA CHORRERA VÍA E-25, BABAHOYO - SAN JUAN, LAS MARGARITAS, UNIDAD EDUCATIVA SIMÓN BOLÍVAR, ESCUELA DE EDUCACION BASICA GALO RENÉ PÉREZ, ESCUELA DE EDUCACION BASICA 15 DE AGOSTO, ESCUELA DE EDUCACIÓN BÁSICA GEOVANNI AMADEO AGNOLETO CALLEGARI, UNIDAD EDUCATIVA TOMÁS GONZÁLEZ RUBIO, ESCUELA DE EDUCACION BASICA ISABEL MARIA DE PONCE, ESCUELA DE EDUCACIÓN BÁSICA GILBERTO IGNACIO ABAD GOMEZ, ESCUELA DE EDUCACIÓN BÁSICA JOSÉ LUIS TAMAYO, ESCUELA DE EDUCACION BASICA 26 DE SEPTIEMBRE, ESCUELA DE EDUCACION BASICA 7 DE MAYO, UNIDAD EDUCATIVA VICENTE PIEDRAHITA, UNIDAD EDUCATIVA CARLOS DARWIN, ESCUELA DE EDUCACIÓN BÁSICA 22 DE MARZO, ESCUELA DE EDUCACIÓN BÁSICA MORONA SANTIAGO, RÍO BABAHOYO | SNGR (NINO_2290) |
+| 2026-12-19 | Inundación | JORGE YÁNEZ CASTRO 1,JORGE YÁNEZ CASTRO 2, NUEVA ESPERANZA | SNGR (NINO_3360) |
+| 2026-12-05 | Vendaval | RCTO. LA QUINTANA | SNGR (NINO_2922) |
+| 2026-11-30 | Inundación | RCTO. LAS CONCHAS, EL AROMO, RÍO BABAHOYO | SNGR (NINO_2645) |
+| 2026-11-30 | Hundimiento | LA CHORRERA VIA E-25, FLOR DE RÍO, SAN FERNANDO, MARUJITA | SNGR (NINO_2608) |
+| 2026-11-28 | Inundación | RCTO. SAN FERNANDO, COLORADO DEL RIO, LAS MARGARITAS.  RÍO BABAHOYO | SNGR (NINO_2588) |
 
 Solo se listan los eventos de la SNGR. Los reportados por la prensa se cuentan en «Por qué», pero no se publican uno por uno.
 

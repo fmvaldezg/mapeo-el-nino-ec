@@ -1,20 +1,20 @@
 # Bella Vista (Santa Cruz, Galápagos)
 
-**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-14 · lista de preparación: puesto 28 de 28 · código DPA 200351
+**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-21 · recurrentes: puesto 32 de 32 · código DPA 200351
 
 ![Mapa del área propuesta](mapa.svg)
 
 ## Por qué
 
 - **Temporada (desde 2026-09-01):** 7 eventos en 5 semanas distintas (SNGR: 7, prensa: 2); el último, el 2026-11-24.
-- **Últimos 21 días:** 1 eventos.
+- **Últimos 21 días:** sin eventos registrados.
 - **Tipos:** Inundación (10), Colapso estructural (1), Lluvias intensas (1).
 - **Afectación reportada en la temporada:** 4 760 personas afectadas o damnificadas, 1 276 viviendas afectadas o destruidas, 1 fallecido. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
 - **El Niño:** 7 de 7 eventos de la SNGR cumplen su criterio de El Niño; 2 de 2 eventos de prensa mencionan El Niño.
 
 ## Qué falta en OSM
 
-Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) y OSM del 2026-12-14.
+Medido dentro del área propuesta, con edificaciones de Overture (2026-12-16.0) y OSM del 2026-12-20.
 
 | | Área propuesta |
 |---|---:|
@@ -37,17 +37,17 @@ Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) 
 
 ## Ortofotos del IGM
 
-No hay ortofotos del IGM publicadas que cubran el área (catálogo del 2026-12-14). Usar las imágenes que ofrece el editor.
+No hay ortofotos del IGM publicadas que cubran el área (catálogo del 2026-12-21). Usar las imágenes que ofrece el editor.
 
 ## Eventos más recientes de la SNGR
 
 | Fecha | Tipo | Lugar | Fuente |
 |---|---|---|---|
-| 2026-11-24 | Inundación | Fragata, Marchena, Parque Artesanal | SNGR (NINO_2302) |
-| 2026-11-21 | Inundación | Barrio La Escalesia, Las Orquideas, Salasaca, Santa Rosa | SNGR (NINO_2107) |
-| 2026-11-21 | Inundación | Divino Niño, Miramar, La Fortuna, Media Luna, El Bosque, Tomas de Berlanga, vía a Baltra 4 ½, Los Cerezos, El Camote, El Cascajo, El Occidente, Guayabillo, Vía al Cascajo | SNGR (NINO_2105) |
-| 2026-11-14 | Inundación | Curva Brava | SNGR (NINO_1819) |
-| 2026-11-14 | Inundación | Entrada al Bosque | SNGR (NINO_1816) |
+| 2026-11-24 | Inundación | Fragata, Marchena, Parque Artesanal | SNGR (NINO_2339) |
+| 2026-11-21 | Inundación | Barrio La Escalesia, Las Orquideas, Salasaca, Santa Rosa | SNGR (NINO_2140) |
+| 2026-11-21 | Inundación | Divino Niño, Miramar, La Fortuna, Media Luna, El Bosque, Tomas de Berlanga, vía a Baltra 4 ½, Los Cerezos, El Camote, El Cascajo, El Occidente, Guayabillo, Vía al Cascajo | SNGR (NINO_2138) |
+| 2026-11-14 | Inundación | Curva Brava | SNGR (NINO_1849) |
+| 2026-11-14 | Inundación | Entrada al Bosque | SNGR (NINO_1846) |
 
 Solo se listan los eventos de la SNGR. Los reportados por la prensa se cuentan en «Por qué», pero no se publican uno por uno.
 

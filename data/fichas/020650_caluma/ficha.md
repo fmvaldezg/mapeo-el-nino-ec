@@ -1,6 +1,6 @@
 # Caluma (Caluma, Bolívar)
 
-**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-14 · lista reactiva: puesto 1 de 20 · lista de preparación: puesto 5 de 28 · código DPA 020650
+**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-21 · recientes: puesto 1 de 23 · recurrentes: puesto 7 de 32 · código DPA 020650
 
 ![Mapa del área propuesta](mapa.svg)
 
@@ -9,12 +9,12 @@
 - **Temporada (desde 2026-09-01):** 15 eventos en 5 semanas distintas (SNGR: 15, prensa: 0); el último, el 2026-12-07.
 - **Últimos 21 días:** 4 eventos.
 - **Tipos:** Inundación (9), Deslizamiento (3), Aluvión (2), Erosión hídrica (1).
-- **Afectación reportada en la temporada:** 976 personas afectadas o damnificadas, 300 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
+- **Afectación reportada en la temporada:** 1 011 personas afectadas o damnificadas, 300 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
 - **El Niño:** 15 de 15 eventos de la SNGR cumplen su criterio de El Niño.
 
 ## Qué falta en OSM
 
-Medido dentro del área propuesta y de la prioritaria, con edificaciones de Overture (2026-11-18.0) y OSM del 2026-12-14.
+Medido dentro del área propuesta y de la prioritaria, con edificaciones de Overture (2026-12-16.0) y OSM del 2026-12-20.
 
 | | Área propuesta | Área prioritaria (eventos recientes) |
 |---|---:|---:|
@@ -36,7 +36,7 @@ Medido dentro del área propuesta y de la prioritaria, con edificaciones de Over
 
 ## Ortofotos del IGM
 
-Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-14): juntas, cubren el 97 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
+Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-21): juntas, cubren el 97 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
 
 | Toma | Capa | Resolución | Cubre del área | Servicio WMS |
 |---|---|---:|---:|---|
@@ -70,12 +70,12 @@ Son imágenes anteriores a los eventos de la temporada: sirven para edificacione
 
 | Fecha | Tipo | Lugar | Fuente |
 |---|---|---|---|
-| 2026-12-07 | Inundación | Varios sectores: Caluma Viejo, Charquiyacu, Retiro de Charquiyacu, Progreso, San José,  San Vicente de Pacana, Pital, Pita | SNGR (NINO_2950) |
-| 2026-12-07 | Deslizamiento | Varios sectores: San Vicente de Pacana, Guayabal | SNGR (NINO_2944) |
-| 2026-12-07 | Inundación | San Ana | SNGR (NINO_2940) |
-| 2026-12-05 | Aluvión (Flujos) | Cabecera de Yatuvi | SNGR (NINO_2879) |
-| 2026-11-18 | Aluvión (Flujos) | vía el triunfo - Yatuvi | SNGR (NINO_1966) |
-| 2026-11-18 | Inundación | varios sectores: Barrio Central - Caluma Viejo, Despertar, Estero del Pescado, La Fortuna, Guayabal, Las Palmas, Cacahoyacu, Piedra Redonda, Pita Silencio, El triunfo | SNGR (NINO_1962) |
+| 2026-12-07 | Inundación | Varios sectores: Caluma Viejo, Charquiyacu, Retiro de Charquiyacu, Progreso, San José,  San Vicente de Pacana, Pital, Pita | SNGR (NINO_3012) |
+| 2026-12-07 | Deslizamiento | Varios sectores: San Vicente de Pacana, Guayabal | SNGR (NINO_3006) |
+| 2026-12-07 | Inundación | San Ana | SNGR (NINO_3002) |
+| 2026-12-05 | Aluvión (Flujos) | Cabecera de Yatuvi | SNGR (NINO_2941) |
+| 2026-11-18 | Aluvión (Flujos) | vía el triunfo - Yatuvi | SNGR (NINO_1997) |
+| 2026-11-18 | Inundación | varios sectores: Barrio Central - Caluma Viejo, Despertar, Estero del Pescado, La Fortuna, Guayabal, Las Palmas, Cacahoyacu, Piedra Redonda, Pita Silencio, El triunfo | SNGR (NINO_1993) |
 
 ---
 

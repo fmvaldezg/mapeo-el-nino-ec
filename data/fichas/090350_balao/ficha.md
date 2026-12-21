@@ -1,20 +1,20 @@
 # Balao (Balao, Guayas)
 
-**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-14 · lista de preparación: puesto 27 de 28 · código DPA 090350
+**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-21 · recurrentes: puesto 30 de 32 · código DPA 090350
 
 ![Mapa del área propuesta](mapa.svg)
 
 ## Por qué
 
-- **Temporada (desde 2026-09-01):** 16 eventos en 8 semanas distintas (SNGR: 16, prensa: 0); el último, el 2026-12-05.
-- **Últimos 21 días:** 1 eventos.
-- **Tipos:** Inundación (16).
+- **Temporada (desde 2026-09-01):** 17 eventos en 9 semanas distintas (SNGR: 17, prensa: 0); el último, el 2026-12-18.
+- **Últimos 21 días:** 2 eventos.
+- **Tipos:** Inundación (17).
 - **Afectación reportada en la temporada:** 1 920 personas afectadas o damnificadas, 620 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
-- **El Niño:** 11 de 16 eventos de la SNGR cumplen su criterio de El Niño.
+- **El Niño:** 11 de 17 eventos de la SNGR cumplen su criterio de El Niño.
 
 ## Qué falta en OSM
 
-Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) y OSM del 2026-12-14.
+Medido dentro del área propuesta, con edificaciones de Overture (2026-12-16.0) y OSM del 2026-12-20.
 
 | | Área propuesta |
 |---|---:|
@@ -41,7 +41,7 @@ Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) 
 
 ## Ortofotos del IGM
 
-Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-14): juntas, cubren el 100 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
+Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-21): juntas, cubren el 100 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
 
 | Toma | Capa | Resolución | Cubre del área | Servicio WMS |
 |---|---|---:|---:|---|
@@ -82,12 +82,12 @@ Son imágenes anteriores a los eventos de la temporada: sirven para edificacione
 
 | Fecha | Tipo | Lugar | Fuente |
 |---|---|---|---|
-| 2026-12-05 | Inundación | Vía  al Puerto | SNGR (NINO_2891) |
-| 2026-11-22 | Inundación | Recinto Cien familias | SNGR (NINO_2126) |
-| 2026-11-18 | Inundación | Varios sectores ( Ciudadela Barrio Nuevo, Ciudadela Las Madres, Puerto Balao y Brisas del Río) | SNGR (NINO_1987) |
-| 2026-11-04 | Inundación | Varios sectores (unidades educativas) | SNGR (NINO_1463) |
-| 2026-11-02 | Inundación | Sector las madres y Cdla. Santa Teresita | SNGR (NINO_1387) |
-| 2026-10-28 | Inundación | Varios sectores (unidades educativas) | SNGR (NINO_1159) |
+| 2026-12-18 | Inundación | Varios sectores ( Las Madres,Ciudadela Santa Teresita, ?Ciudadela Barrio Nuevo) | SNGR (NINO_3357) |
+| 2026-12-05 | Inundación | Vía  al Puerto | SNGR (NINO_2953) |
+| 2026-11-22 | Inundación | Recinto Cien familias | SNGR (NINO_2159) |
+| 2026-11-18 | Inundación | Varios sectores ( Ciudadela Barrio Nuevo, Ciudadela Las Madres, Puerto Balao y Brisas del Río) | SNGR (NINO_2018) |
+| 2026-11-04 | Inundación | Varios sectores (unidades educativas) | SNGR (NINO_1477) |
+| 2026-11-02 | Inundación | Sector las madres y Cdla. Santa Teresita | SNGR (NINO_1395) |
 
 ---
 

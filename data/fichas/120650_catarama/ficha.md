@@ -1,20 +1,20 @@
 # Catarama (Urdaneta, Los Ríos)
 
-**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-14 · lista reactiva: puesto 4 de 20 · lista de preparación: puesto 3 de 28 · código DPA 120650
+**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-21 · recientes: puesto 11 de 23 · recurrentes: puesto 3 de 32 · código DPA 120650
 
 ![Mapa del área propuesta](mapa.svg)
 
 ## Por qué
 
-- **Temporada (desde 2026-09-01):** 14 eventos en 9 semanas distintas (SNGR: 14, prensa: 0); el último, el 2026-12-12.
-- **Últimos 21 días:** 6 eventos.
-- **Tipos:** Inundación (8), Erosión hídrica (4), Hundimiento (1), Vendaval (1).
-- **Afectación reportada en la temporada:** 1 532 personas afectadas o damnificadas, 424 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
-- **El Niño:** 14 de 14 eventos de la SNGR cumplen su criterio de El Niño.
+- **Temporada (desde 2026-09-01):** 16 eventos en 10 semanas distintas (SNGR: 16, prensa: 0); el último, el 2026-12-19.
+- **Últimos 21 días:** 4 eventos.
+- **Tipos:** Inundación (9), Erosión hídrica (5), Hundimiento (1), Vendaval (1).
+- **Afectación reportada en la temporada:** 1 587 personas afectadas o damnificadas, 444 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
+- **El Niño:** 16 de 16 eventos de la SNGR cumplen su criterio de El Niño.
 
 ## Qué falta en OSM
 
-Medido dentro del área propuesta y de la prioritaria, con edificaciones de Overture (2026-11-18.0) y OSM del 2026-12-14.
+Medido dentro del área propuesta y de la prioritaria, con edificaciones de Overture (2026-12-16.0) y OSM del 2026-12-20.
 
 | | Área propuesta | Área prioritaria (eventos recientes) |
 |---|---:|---:|
@@ -36,7 +36,7 @@ Medido dentro del área propuesta y de la prioritaria, con edificaciones de Over
 
 ## Ortofotos del IGM
 
-Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-14): juntas, cubren el 45 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
+Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-21): juntas, cubren el 45 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
 
 | Toma | Capa | Resolución | Cubre del área | Servicio WMS |
 |---|---|---:|---:|---|
@@ -68,12 +68,12 @@ Son imágenes anteriores a los eventos de la temporada: sirven para edificacione
 
 | Fecha | Tipo | Lugar | Fuente |
 |---|---|---|---|
-| 2026-12-12 | Hundimiento | VÍA A LA HOJITA, CERCA DE LA HACIENDA SAN VICENTE, RÍO CATARAMA | SNGR (NINO_3061) |
-| 2026-12-08 | Erosión Hídrica | PUENTE GRAMALOTE CHICO-RIO LAS PIEDRAS | SNGR (NINO_2957) |
-| 2026-11-30 | Inundación | RCTO. LA UVA , RÍO CARACOL | SNGR (NINO_2604) |
-| 2026-11-24 | Erosión Hídrica | POR EL PUENTE  CARACOL | SNGR (NINO_2289) |
-| 2026-11-24 | Erosión Hídrica | CARACOL VIA A LA UNIÓN | SNGR (NINO_2287) |
-| 2026-11-24 | Inundación | CARACOL VIA A LA UNIÓN, RÍO CARACOL | SNGR (NINO_2264) |
+| 2026-12-19 | Erosión Hídrica | CARACOL VIA A LA UNIÓN, RÍO CARACOL | SNGR (NINO_3373) |
+| 2026-12-19 | Inundación | LA UVA, VICENTE ROCAFUERTE, BODEGUITA, CAÑAVERAL, RIO CARACOL | SNGR (NINO_3364) |
+| 2026-12-12 | Hundimiento | VÍA A LA HOJITA, CERCA DE LA HACIENDA SAN VICENTE, RÍO CATARAMA | SNGR (NINO_3133) |
+| 2026-12-08 | Erosión Hídrica | PUENTE GRAMALOTE CHICO-RIO LAS PIEDRAS | SNGR (NINO_3024) |
+| 2026-11-30 | Inundación | RCTO. LA UVA , RÍO CARACOL | SNGR (NINO_2646) |
+| 2026-11-24 | Erosión Hídrica | POR EL PUENTE  CARACOL | SNGR (NINO_2325) |
 
 ---
 

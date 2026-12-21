@@ -1,20 +1,20 @@
 # Baba (Baba, Los Ríos)
 
-**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-14 · lista de preparación: puesto 7 de 28 · código DPA 120250
+**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-21 · recurrentes: puesto 8 de 32 · código DPA 120250
 
 ![Mapa del área propuesta](mapa.svg)
 
 ## Por qué
 
-- **Temporada (desde 2026-09-01):** 18 eventos en 7 semanas distintas (SNGR: 18, prensa: 0); el último, el 2026-11-24.
+- **Temporada (desde 2026-09-01):** 19 eventos en 8 semanas distintas (SNGR: 19, prensa: 0); el último, el 2026-12-18.
 - **Últimos 21 días:** 1 eventos.
-- **Tipos:** Inundación (16), Vendaval (2).
-- **Afectación reportada en la temporada:** 1 969 personas afectadas o damnificadas, 979 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
-- **El Niño:** 18 de 18 eventos de la SNGR cumplen su criterio de El Niño.
+- **Tipos:** Inundación (17), Vendaval (2).
+- **Afectación reportada en la temporada:** 2 494 personas afectadas o damnificadas, 1 229 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
+- **El Niño:** 19 de 19 eventos de la SNGR cumplen su criterio de El Niño.
 
 ## Qué falta en OSM
 
-Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) y OSM del 2026-12-14.
+Medido dentro del área propuesta, con edificaciones de Overture (2026-12-16.0) y OSM del 2026-12-20.
 
 | | Área propuesta |
 |---|---:|
@@ -40,7 +40,7 @@ Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) 
 
 ## Ortofotos del IGM
 
-Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-14): la cubre el 37 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
+Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-21): la cubre el 37 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
 
 | Toma | Capa | Resolución | Cubre del área | Servicio WMS |
 |---|---|---:|---:|---|
@@ -67,12 +67,12 @@ Son imágenes anteriores a los eventos de la temporada: sirven para edificacione
 
 | Fecha | Tipo | Lugar | Fuente |
 |---|---|---|---|
-| 2026-11-24 | Inundación | ESCUELA DE EDUCACIÓN BÁSICA BENJAMÍN ROSALES ASPIAZU | SNGR (NINO_2267) |
-| 2026-11-23 | Inundación | ESCUELA DE EDUCACION BASICA MERCEDES MOLINA | SNGR (NINO_2179) |
-| 2026-11-23 | Inundación | ESCUELA DE EDUCACIÓN BÁSICA CESAR ERNESTO MEDINA SALINAS, ESCUELA DE EDUCACIÓN BÁSICA MERCEDES MOLINA, ESCUELA DE EDUCACIÓN BÁSICA BENJAMÍN ROSALES ASPIAZU | SNGR (NINO_2178) |
-| 2026-11-19 | Vendaval | RCTO. SIERRA MAESTRA | SNGR (NINO_2018) |
-| 2026-11-19 | Inundación | ESCUELA DE EDUCACION BASICA NAHIN ISAIAS BARQUET, ESCUELA D EDUCACION BASICA 24 DE MAYO, UNIDAD EDUCATIVA LOS ANGELES, ESCUELA DE EDUCACION BASICA PAULO FREIRE, ESCUELA DE EDUCACION BASICA CARCHI, ESCUELA DE EDUCACION BASICA MARTIN FIERRO, ESCUELA DE EDUCACION BASICA JUAN JAVIER ESPINOZA, UNIDAD EDUCATIVA LEONIDAS PLAZA GUTIERREZ, ESCUELA DE EDUCACION BASICA BRASIL, UNIDAD EDUCATIVA 23 DE JUNIO, CENTRO DE EDUCACION INICIAL AMARILIS SANDOYA CEPEDA, ESCUELA DE EDUCACION BASICA MIGUEL DE CERVANTES, INSTITUCION EDUCATIVA ESPECIALIZADA EL SOL SALE PARA TODOS | SNGR (NINO_1998) |
-| 2026-11-19 | Inundación | INSTITUCIÓN EDUCATIVA ESPECIALIZADA EL SOL SALE PARA TODOS, ESCUELA DE EDUCACIÓN BÁSICA MIGUEL DE CERVANTES, CENTRO DE EDUCACIÓN INICIAL AMARILIS SANDOYA CEPEDA, UNIDAD EDUCATIVA 23 DE JUNIO, ESCUELA DE EDUCACIÓN BÁSICA BRASIL, UNIDAD EDUCATIVA LEÓNIDAS PLAZA GUTIÉRREZ, ESCUELA DE EDUCACIÓN BÁSICA JUAN JAVIER ESPINOZA, ESCUELA DE EDUCACIÓN BÁSICA MARTIN FIERRO, ESCUELA DE EDUCACIÓN BÁSICA CARCHI, ESCUELA DE EDUCACIÓN BÁSICA PAULO FREIRE, UNIDAD EDUCATIVA LOS ÁNGELES, ESCUELA DE EDUCACIÓN BÁSICA NAHIN ISAÍAS BARQUET, ESCUELA DE EDUCACIÓN BÁSICA BENJAMÍN ROSALES ASPIAZU, ESCUELA DE EDUCACIÓN BÁSICA 24 DE MAYO | SNGR (NINO_1995) |
+| 2026-12-18 | Inundación | CDLA. RINCON DE CUBA | SNGR (NINO_3270) |
+| 2026-11-24 | Inundación | ESCUELA DE EDUCACIÓN BÁSICA BENJAMÍN ROSALES ASPIAZU | SNGR (NINO_2300) |
+| 2026-11-23 | Inundación | ESCUELA DE EDUCACION BASICA MERCEDES MOLINA | SNGR (NINO_2212) |
+| 2026-11-23 | Inundación | ESCUELA DE EDUCACIÓN BÁSICA CESAR ERNESTO MEDINA SALINAS, ESCUELA DE EDUCACIÓN BÁSICA MERCEDES MOLINA, ESCUELA DE EDUCACIÓN BÁSICA BENJAMÍN ROSALES ASPIAZU | SNGR (NINO_2211) |
+| 2026-11-19 | Vendaval | RCTO. SIERRA MAESTRA | SNGR (NINO_2050) |
+| 2026-11-19 | Inundación | ESCUELA DE EDUCACION BASICA NAHIN ISAIAS BARQUET, ESCUELA D EDUCACION BASICA 24 DE MAYO, UNIDAD EDUCATIVA LOS ANGELES, ESCUELA DE EDUCACION BASICA PAULO FREIRE, ESCUELA DE EDUCACION BASICA CARCHI, ESCUELA DE EDUCACION BASICA MARTIN FIERRO, ESCUELA DE EDUCACION BASICA JUAN JAVIER ESPINOZA, UNIDAD EDUCATIVA LEONIDAS PLAZA GUTIERREZ, ESCUELA DE EDUCACION BASICA BRASIL, UNIDAD EDUCATIVA 23 DE JUNIO, CENTRO DE EDUCACION INICIAL AMARILIS SANDOYA CEPEDA, ESCUELA DE EDUCACION BASICA MIGUEL DE CERVANTES, INSTITUCION EDUCATIVA ESPECIALIZADA EL SOL SALE PARA TODOS | SNGR (NINO_2029) |
 
 ---
 

@@ -1,20 +1,20 @@
 # Palestina (Palestina, Guayas)
 
-**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-14 · lista de preparación: puesto 16 de 28 · código DPA 091350
+**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-21 · recurrentes: puesto 21 de 32 · código DPA 091350
 
 ![Mapa del área propuesta](mapa.svg)
 
 ## Por qué
 
 - **Temporada (desde 2026-09-01):** 23 eventos en 10 semanas distintas (SNGR: 23, prensa: 0); el último, el 2026-12-02.
-- **Últimos 21 días:** 2 eventos.
+- **Últimos 21 días:** 1 eventos.
 - **Tipos:** Inundación (18), Caídas (2), Lluvias intensas (2), Vendaval (1).
 - **Afectación reportada en la temporada:** 2 687 personas afectadas o damnificadas, 605 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
 - **El Niño:** 22 de 23 eventos de la SNGR cumplen su criterio de El Niño.
 
 ## Qué falta en OSM
 
-Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) y OSM del 2026-12-14.
+Medido dentro del área propuesta, con edificaciones de Overture (2026-12-16.0) y OSM del 2026-12-20.
 
 | | Área propuesta |
 |---|---:|
@@ -44,7 +44,7 @@ Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) 
 
 ## Ortofotos del IGM
 
-Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-14): la cubre el 98 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
+Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-21): la cubre el 98 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
 
 | Toma | Capa | Resolución | Cubre del área | Servicio WMS |
 |---|---|---:|---:|---|
@@ -71,12 +71,12 @@ Son imágenes anteriores a los eventos de la temporada: sirven para edificacione
 
 | Fecha | Tipo | Lugar | Fuente |
 |---|---|---|---|
-| 2026-12-02 | Inundación | Recinto Macul | SNGR (NINO_2635) |
-| 2026-11-25 | Inundación | Varios sectores (El Pijio y El Carmen) | SNGR (NINO_2309) |
-| 2026-11-19 | Inundación | Varios sectores (La Corona, Las Abras, Macul y San Jacinto) | SNGR (NINO_2008) |
-| 2026-11-15 | Inundación | Varios sectores (Macul de Abajo y Las Abras ) | SNGR (NINO_1857) |
-| 2026-11-12 | Inundación | Barrio San Ramón | SNGR (NINO_1786) |
-| 2026-11-09 | Inundación | Varios sectores | SNGR (NINO_1692) |
+| 2026-12-02 | Inundación | Recinto Macul | SNGR (NINO_2689) |
+| 2026-11-25 | Inundación | Varios sectores (El Pijio y El Carmen) | SNGR (NINO_2346) |
+| 2026-11-19 | Inundación | Varios sectores (La Corona, Las Abras, Macul y San Jacinto) | SNGR (NINO_2040) |
+| 2026-11-15 | Inundación | Varios sectores (Macul de Abajo y Las Abras ) | SNGR (NINO_1887) |
+| 2026-11-12 | Inundación | Barrio San Ramón | SNGR (NINO_1816) |
+| 2026-11-09 | Inundación | Varios sectores | SNGR (NINO_1720) |
 
 ---
 

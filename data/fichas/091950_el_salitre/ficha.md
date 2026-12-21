@@ -1,6 +1,6 @@
 # El Salitre (Salitre, Guayas)
 
-**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-14 · lista de preparación: puesto 17 de 28 · código DPA 091950
+**Propuesta de área de mapeo para OSM Ecuador** · corte 2026-12-21 · recurrentes: puesto 17 de 32 · código DPA 091950
 
 ![Mapa del área propuesta](mapa.svg)
 
@@ -9,12 +9,12 @@
 - **Temporada (desde 2026-09-01):** 18 eventos en 10 semanas distintas (SNGR: 18, prensa: 2); el último, el 2026-12-13.
 - **Últimos 21 días:** 2 eventos.
 - **Tipos:** Inundación (20).
-- **Afectación reportada en la temporada:** 5 827 personas afectadas o damnificadas, 350 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
+- **Afectación reportada en la temporada:** 7 887 personas afectadas o damnificadas, 650 viviendas afectadas o destruidas. Es la mayor de las cifras de la SNGR y de la prensa: no se suman.
 - **El Niño:** 17 de 18 eventos de la SNGR cumplen su criterio de El Niño; 0 de 2 eventos de prensa mencionan El Niño.
 
 ## Qué falta en OSM
 
-Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) y OSM del 2026-12-14.
+Medido dentro del área propuesta, con edificaciones de Overture (2026-12-16.0) y OSM del 2026-12-20.
 
 | | Área propuesta |
 |---|---:|
@@ -40,7 +40,7 @@ Medido dentro del área propuesta, con edificaciones de Overture (2026-11-18.0) 
 
 ## Ortofotos del IGM
 
-Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-14): juntas, cubren el 100 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
+Las más recientes del geoportal del IGM que cubren el área (catálogo del 2026-12-21): juntas, cubren el 100 % (cobertura medida con una imagen de cada capa). Sirven de fondo para dibujar en iD, JOSM o QGIS.
 
 | Toma | Capa | Resolución | Cubre del área | Servicio WMS |
 |---|---|---:|---:|---|
@@ -74,10 +74,10 @@ Son imágenes anteriores a los eventos de la temporada: sirven para edificacione
 
 | Fecha | Tipo | Lugar | Fuente |
 |---|---|---|---|
-| 2026-12-06 | Inundación | Varios Sectores (Calle Camilo Ponce y Abdón Calderón, Bapao, Semira, San Antonio, Compoña Chica, Los Ángeles, Matapalo, La Judith, Porvenir, Pachay, La Fortuna, Poza de Patillo) | SNGR (NINO_2901) |
-| 2026-11-25 | Inundación | Varios sectores (Santa Marianita, La Fortuna, Briceño, San Juan de Rabasco, Tres Mangos, La Victoria, Sauces, Carretones Luz María, Los Ángeles, San Vicente) | SNGR (NINO_2312) |
-| 2026-11-21 | Inundación | Varios recintos (Recinto tres marías, Luz de las Pampas, Rosa María, La Vija, El Golfo, Guachapeli Conchita, Rosa, Victoria, Poza de Cacao) | SNGR (NINO_2112) |
-| 2026-11-19 | Inundación | Varios sectores (Menaida, San Nicólas, El Agro, Tierra o Muerte, Galápagos, La Corona) | SNGR (NINO_2004) |
+| 2026-12-06 | Inundación | Varios sectores (Calle Camilo Ponce y Abdón Calderón, Bapao, Semira, San Antonio, Compoña Chica, Los Ángeles, Matapalo, La Judith, Porvenir, Pachay, La Fortuna, Poza de Patillo) | SNGR (NINO_2963) |
+| 2026-11-25 | Inundación | Varios sectores (Santa Marianita, La Fortuna, Briceño, San Juan de Rabasco, Tres Mangos, La Victoria, Sauces, Carretones Luz María, Los Ángeles, San Vicente) | SNGR (NINO_2349) |
+| 2026-11-21 | Inundación | Varios recintos (Recinto tres marías, Luz de las Pampas, Rosa María, La Vija, El Golfo, Guachapeli Conchita, Rosa, Victoria, Poza de Cacao) | SNGR (NINO_2145) |
+| 2026-11-19 | Inundación | Varios sectores (Menaida, San Nicólas, El Agro, Tierra o Muerte, Galápagos, La Corona) | SNGR (NINO_2035) |
 
 Solo se listan los eventos de la SNGR. Los reportados por la prensa se cuentan en «Por qué», pero no se publican uno por uno.
 
